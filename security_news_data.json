@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-01 13:29:19",
+  "last_updated": "2026-12-02 08:31:02",
   "items": [
     {
-      "original_title": "サーバ製品におけるBIOSの脆弱性(CVE-2026-22796)による影響について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-015130.html",
+      "original_title": "Open Source Geospatial Foundationのgeoserver等の複数製品におけるブラインド XPath インジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045619.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-05-12T11:38+09:00",
+      "published": "2026-12-01T13:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "BIOSにおいて、OpenSSL脆弱性(CVE-2026-22796)が見つかりました。\nこの脆弱性により、サービス妨害(DoS)の攻撃を受けるおそれがあります。",
+      "threat_overview": "GeoServerは、ユーザーが地理空間データを共有および編集できるオープンソースのサーバーです。\"org.geoserver:gs-wfs-core\"のバージョン2.27.7、2.28.6、および3.0.2以前、並びに\"org.geotools:gt-metadata\"のバージョン33.7、34.",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Siemens製品に対するアップデート（2026年11月）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042402.html",
+      "original_title": "Open Source Geospatial Foundationのgeoserverにおける不正な認証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045618.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-11-06T18:35+09:00",
+      "published": "2026-12-01T13:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "新規：15件<ul><li><a href=\"https://cert-portal.siemens.com/productcert/html/ssa-105852.html\">SSA-105852: Out of Bounds Read Vulnerability in Simcenter Fem",
+      "threat_overview": "GeoServerは、ユーザーが地理空間データを共有および編集できるオープンソースのサーバーです。バージョン2.27.7、2.28.6、および3.0.2より前の「org.geoserver:gs-ows」では、service=x/WFSのようなプレフィックス付きのサービスパラメーターがディスパッチャ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "RV3000 A2におけるBMCの脆弱性(CVE-2026-44631他)による影響について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045402.html",
+      "original_title": "オラクルのOracle Autonomous Health Framework等の複数製品における暗号アルゴリズムの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045617.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T11:32+09:00",
+      "published": "2026-12-01T13:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "BMCファームウェアに複数の脆弱性が見つかりました。この脆弱性により、任意コード実行や情報漏えい、情報改ざん、サービス運用妨害 (DoS)の攻撃を受けるおそれがあります。",
+      "threat_overview": "Oracle Java SE、Oracle GraalVM for JDK、Oracle GraalVM Enterprise Edition製品（コンポーネント：JSSE）における脆弱性です。影響を受けるサポート対象バージョンは、Oracle Java SE：8u511-b32、8u511-per",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "サーバ製品におけるVirtageの脆弱性(CVE-2026-115283 他)による影響について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045401.html",
+      "original_title": "TaniumのZone Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045616.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T11:32+09:00",
+      "published": "2026-12-01T13:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Virtageファームウェアにおいて、複数の脆弱性が見つかりました。\nこの脆弱性により、情報漏えいや情報改ざん、サービス運用妨害 (DoS)の攻撃を受けるおそれがあります。",
+      "threat_overview": "TaniumはTanium Zone Serverにおけるサービス拒否の脆弱性に対処しました。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "サーバ製品におけるVirtageの脆弱性(CVE-2026-115288)による影響について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045400.html",
+      "original_title": "TaniumのZone Serverにおけるデータの整合性検証不備に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045615.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T11:32+09:00",
+      "published": "2026-12-01T13:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Virtageファームウェアにおいて、仮想COMコンソールの脆弱性が見つかりました。\nこの脆弱性により、情報漏えいや情報改ざん、サービス運用妨害 (DoS)の攻撃を受けるおそれがあります。",
+      "threat_overview": "TaniumはTanium Zone Serverのサービス拒否の脆弱性に対処しました。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "サーバ製品におけるLog Monitorの脆弱性(CVE-2026-105917)による影響について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045399.html",
+      "original_title": "TaniumのTanium Core Content - MSSQLにおけるインジェクションに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045614.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T11:31+09:00",
+      "published": "2026-12-01T13:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "RV3000用 Log Monitor(VMware版)において、ESXiホストのアカウント情報が漏洩する恐れがある脆弱性が見つかりました。",
+      "threat_overview": "Taniumは、Core Content - MSSQLにおける不適切な入力検証の脆弱性を修正しました。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのOracle Email Centerにおけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045398.html",
+      "original_title": "オラクルのSiebel Self Serviceにおけるアクセス制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045613.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-11-30T10:02+09:00",
+      "published": "2026-12-01T13:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle E-Business SuiteのOracle Email Center製品（コンポーネント：メッセージコンポーネント）に脆弱性があります。影響を受けるサポート対象バージョンは12.2.3から12.2.15までです。簡単に悪用可能な脆弱性により、HTTP経由でネットワークアクセスが可能",
+      "threat_overview": "Oracle Siebel CRMのSiebel Apps - Self Service製品（コンポーネント：Helpdesk/Training）に脆弱性が存在します。影響を受けるサポート対象バージョンは17.0から26.6までです。簡単に悪用可能なこの脆弱性により、HTTP経由でネットワークにアク",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045397.html",
+      "original_title": "ヒューレット・パッカード・エンタープライズのArubaOS-Switch (AOS-S)におけるスタックベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045612.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-11-30T10:02+09:00",
+      "published": "2026-12-01T13:25+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "WindowsカーネルにおけるUse after freeの脆弱性により、不正な攻撃者が物理的な攻撃を用いて権限を昇格させることが可能です。",
+      "threat_overview": "AOS-Sの影響を受けるインターフェースにバッファオーバーフローの脆弱性が存在します。この脆弱性を悪用されると、認証済みのリモート攻撃者が影響を受けるシステムでサービス拒否（DoS）状態を引き起こす可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における境界外読み取りに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045396.html",
+      "original_title": "ヒューレット・パッカード・エンタープライズのArubaOS-Switch (AOS-S)における権限管理に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045611.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-11-30T10:02+09:00",
+      "published": "2026-12-01T13:25+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windowsテキストサービスフレームワークにおける境界外読み取りの脆弱性により、認証された攻撃者がローカルで権限を昇格させることが可能となります。",
+      "threat_overview": "AOS-Sのウェブ管理インターフェースに認証バイパスの脆弱性が存在します。この脆弱性を悪用されると、認証されていないリモート攻撃者が影響を受けるシステムに不正にアクセスできる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045395.html",
+      "original_title": "ヒューレット・パッカード・エンタープライズのArubaOS-Switch (AOS-S)における認証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045610.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-11-30T10:02+09:00",
+      "published": "2026-12-01T13:25+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,70 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "WindowsインストーラーにおけるUse after freeの脆弱性により、認証された攻撃者がローカルで特権を昇格させることが可能です。",
+      "threat_overview": "AOS-Sの管理インターフェースに脆弱性が特定されており、特定の攻撃者が制御外の前提条件を満たした場合、認証されていないリモート攻撃者が既存の認証制御を回避できる可能性があります。攻撃が成功すると、攻撃者は対象システムに不正アクセスをする可能性があります。",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Nextgen Healthcare Mirth Connect",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA KEV Catalog",
+      "published": "Tue, 01 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "OFFIS DCMTK (DICOM Toolkit)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "source": "CISA KEV Catalog",
+      "published": "Tue, 01 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-02.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "WAGO OS Linux",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "source": "CISA KEV Catalog",
+      "published": "Tue, 01 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-335-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
@@ -353,69 +416,6 @@
         "Medium"
       ],
       "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 24 Nov 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-02.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA KEV Catalog",
-      "published": "Mon, 23 Nov 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added two new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https:/",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "CISA KEV Catalog",
-      "published": "Fri, 20 Nov 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<div class=\"OutlineElement Ltr SCXW266414493 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vu",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-02 08:31:02",
+  "last_updated": "2026-12-03 05:32:14",
   "items": [
     {
-      "original_title": "Open Source Geospatial Foundationのgeoserver等の複数製品におけるブラインド XPath インジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045619.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における代替パスの保護に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045869.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:26+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "GeoServerは、ユーザーが地理空間データを共有および編集できるオープンソースのサーバーです。\"org.geoserver:gs-wfs-core\"のバージョン2.27.7、2.28.6、および3.0.2以前、並びに\"org.geotools:gt-metadata\"のバージョン33.7、34.",
+      "threat_overview": "Windows FileCryptドライバーの不適切なアクセス制御により、認可された攻撃者がローカルで情報を開示する可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Open Source Geospatial Foundationのgeoserverにおける不正な認証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045618.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における境界外読み取りに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045868.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:26+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "GeoServerは、ユーザーが地理空間データを共有および編集できるオープンソースのサーバーです。バージョン2.27.7、2.28.6、および3.0.2より前の「org.geoserver:gs-ows」では、service=x/WFSのようなプレフィックス付きのサービスパラメーターがディスパッチャ",
+      "threat_overview": "デスクトップウィンドウマネージャーにおける境界外読み取りの脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのOracle Autonomous Health Framework等の複数製品における暗号アルゴリズムの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045617.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045867.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:26+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle Java SE、Oracle GraalVM for JDK、Oracle GraalVM Enterprise Edition製品（コンポーネント：JSSE）における脆弱性です。影響を受けるサポート対象バージョンは、Oracle Java SE：8u511-b32、8u511-per",
+      "threat_overview": "Windows XWizard Frameworkにおけるヒープバッファオーバーフローの脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "TaniumのZone Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045616.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 11 26h1における複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045866.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:26+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "TaniumはTanium Zone Serverにおけるサービス拒否の脆弱性に対処しました。",
+      "threat_overview": "WindowsコンテナーアイソレーションFSフィルタードライバー（unionfs.sys）において、信頼されていないポインターが逆参照されることで、認可された攻撃者がローカル環境で特権を昇格させることが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "TaniumのZone Serverにおけるデータの整合性検証不備に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045615.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045865.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:26+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "TaniumはTanium Zone Serverのサービス拒否の脆弱性に対処しました。",
+      "threat_overview": "Windows Broadcast DVR User ServiceにおけるUse after freeの脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "TaniumのTanium Core Content - MSSQLにおけるインジェクションに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045614.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における暗号アルゴリズムの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045864.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:26+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Taniumは、Core Content - MSSQLにおける不適切な入力検証の脆弱性を修正しました。",
+      "threat_overview": "Windows DPAPI（データ保護アプリケーションプログラミングインターフェース）で壊れた、またはリスクのある暗号アルゴリズムを使用することにより、認可された攻撃者がローカルで権限を昇格させることが可能になります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのSiebel Self Serviceにおけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045613.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品におけるTime-of-check Time-of-use (TOCTOU) 競合状態の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045863.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:26+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle Siebel CRMのSiebel Apps - Self Service製品（コンポーネント：Helpdesk/Training）に脆弱性が存在します。影響を受けるサポート対象バージョンは17.0から26.6までです。簡単に悪用可能なこの脆弱性により、HTTP経由でネットワークにアク",
+      "threat_overview": "Windows Projected File System における検査時点と使用時点（TOCTOU）の競合状態により、権限を持つ攻撃者がローカルで情報を開示できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "ヒューレット・パッカード・エンタープライズのArubaOS-Switch (AOS-S)におけるスタックベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045612.html",
+      "original_title": "マイクロソフトのMicrosoft Windows Server 2016等の複数製品における複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045862.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:25+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "AOS-Sの影響を受けるインターフェースにバッファオーバーフローの脆弱性が存在します。この脆弱性を悪用されると、認証済みのリモート攻撃者が影響を受けるシステムでサービス拒否（DoS）状態を引き起こす可能性があります。",
+      "threat_overview": "Windows ファイル サーバー リソース管理サービスのヒープベースのバッファオーバーフローにより、認可された攻撃者がローカルで権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "ヒューレット・パッカード・エンタープライズのArubaOS-Switch (AOS-S)における権限管理に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045611.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるTime-of-check Time-of-use (TOCTOU) 競合状態の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045861.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:25+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "AOS-Sのウェブ管理インターフェースに認証バイパスの脆弱性が存在します。この脆弱性を悪用されると、認証されていないリモート攻撃者が影響を受けるシステムに不正にアクセスできる可能性があります。",
+      "threat_overview": "Windowsのリダイレクトドライブバッファリングにおけるチェック時と使用時の時間差（TOCTOU）レースコンディションにより、権限を持つ攻撃者がローカルで情報を開示する可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "ヒューレット・パッカード・エンタープライズのArubaOS-Switch (AOS-S)における認証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045610.html",
+      "original_title": "マイクロソフトのMicrosoft Windows Server 2016等の複数製品における認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045860.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T13:25+09:00",
+      "published": "2026-12-02T14:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,28 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "AOS-Sの管理インターフェースに脆弱性が特定されており、特定の攻撃者が制御外の前提条件を満たした場合、認証されていないリモート攻撃者が既存の認証制御を回避できる可能性があります。攻撃が成功すると、攻撃者は対象システムに不正アクセスをする可能性があります。",
+      "threat_overview": "Windows DHCP サーバーの不適切なアクセス制御により、権限のない攻撃者がネットワーク上でなりすましを行うことが可能となります。",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Defense Critical Infrastructure Community Coordination Guide",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "source": "CISA KEV Catalog",
+      "published": "Wed, 02 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p>Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential ser",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
@@ -395,27 +416,6 @@
         "Medium"
       ],
       "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-03.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "AutomationDirect C-More EA9 Programming Software",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 24 Nov 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

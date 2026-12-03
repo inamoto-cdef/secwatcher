@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-03 05:32:14",
+  "last_updated": "2026-12-04 05:54:12",
   "items": [
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における代替パスの保護に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045869.html",
+      "original_title": "SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000186.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T14:22+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows FileCryptドライバーの不適切なアクセス制御により、認可された攻撃者がローカルで情報を開示する可能性があります。",
+      "threat_overview": "SHIRASAGI Projectが提供するSHIRASAGIには、次の脆弱性が存在します。<ul><li>サーバサイドリクエストフォージェリ（CWE-918）- CVE-2026-137283</li></ul>この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における境界外読み取りに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045868.html",
+      "original_title": "TaniumのCore Contentにおける引数の挿入または変更に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046229.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "デスクトップウィンドウマネージャーにおける境界外読み取りの脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能です。",
+      "threat_overview": "TaniumはCore Contentにおける引数インジェクションの脆弱性を修正しました。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045867.html",
+      "original_title": "TaniumのCore Contentにおける入力確認に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046228.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows XWizard Frameworkにおけるヒープバッファオーバーフローの脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能となります。",
+      "threat_overview": "Taniumは、Core Contentにおける不適切な入力検証の脆弱性を修正しました。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 11 26h1における複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045866.html",
+      "original_title": "TaniumのEmerging Issues Contentにおける信頼できない検索パスに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046227.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "WindowsコンテナーアイソレーションFSフィルタードライバー（unionfs.sys）において、信頼されていないポインターが逆参照されることで、認可された攻撃者がローカル環境で特権を昇格させることが可能となります。",
+      "threat_overview": "Taniumは、新たに発生した問題のコンテンツにおけるローカル権限昇格の脆弱性を修正しました。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045865.html",
+      "original_title": "TaniumのEmerging Issues Contentにおける信頼性の低い送信元の使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046226.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Broadcast DVR User ServiceにおけるUse after freeの脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能です。",
+      "threat_overview": "Taniumは、新たに発見されたローカル権限昇格の脆弱性に対処しました。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における暗号アルゴリズムの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045864.html",
+      "original_title": "オラクルのEnterprise Manager for Oracle Databaseにおけるアクセス制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046225.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows DPAPI（データ保護アプリケーションプログラミングインターフェース）で壊れた、またはリスクのある暗号アルゴリズムを使用することにより、認可された攻撃者がローカルで権限を昇格させることが可能になります。",
+      "threat_overview": "Oracle Enterprise Manager（コンポーネント: Core）のOracle Enterprise Manager for Oracle Database製品における脆弱性です。影響を受けるサポート対象バージョンは24.1です。容易に悪用可能な脆弱性により、HTTP経由でネットワー",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品におけるTime-of-check Time-of-use (TOCTOU) 競合状態の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045863.html",
+      "original_title": "オラクルのPeopleSoft Enterprise FIN Engineering Brazilにおける権限管理に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046224.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Projected File System における検査時点と使用時点（TOCTOU）の競合状態により、権限を持つ攻撃者がローカルで情報を開示できる可能性があります。",
+      "threat_overview": "Oracle PeopleSoftのPeopleSoft Enterprise FIN Engineering Brazil製品（コンポーネント：Engineering）における脆弱性です。影響を受けるサポート対象バージョンは9.1です。ログオン権限を持つ権限の低い攻撃者が、PeopleSoft E",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows Server 2016等の複数製品における複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045862.html",
+      "original_title": "オラクルのJd Edwards Enterpriseone Homebuilderにおける情報漏えいに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046223.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows ファイル サーバー リソース管理サービスのヒープベースのバッファオーバーフローにより、認可された攻撃者がローカルで権限を昇格させることが可能です。",
+      "threat_overview": "Oracle JD EdwardsのJD Edwards EnterpriseOne Homebuilder製品（コンポーネント：Homebuilder Management）に脆弱性があります。影響を受けるサポート対象バージョンは9.2です。容易に悪用可能なこの脆弱性により、JDENET経由でネッ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるTime-of-check Time-of-use (TOCTOU) 競合状態の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045861.html",
+      "original_title": "オラクルのJd Edwards Enterpriseone Localizationsにおける情報漏えいに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046222.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windowsのリダイレクトドライブバッファリングにおけるチェック時と使用時の時間差（TOCTOU）レースコンディションにより、権限を持つ攻撃者がローカルで情報を開示する可能性があります。",
+      "threat_overview": "Oracle JD EdwardsのJD Edwards EnterpriseOne Localizations製品（コンポーネント：LATAM）に脆弱性があります。影響を受けるサポート対象バージョンは9.2です。簡単に悪用可能なこの脆弱性により、ネットワーク経由でJDENETを通じてアクセスできる",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows Server 2016等の複数製品における認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045860.html",
+      "original_title": "オラクルのPeopleSoft Enterprise FIN General Ledgerにおけるアクセス制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046221.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-02T14:08+09:00",
+      "published": "2026-12-03T12:41+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows DHCP サーバーの不適切なアクセス制御により、権限のない攻撃者がネットワーク上でなりすましを行うことが可能となります。",
+      "threat_overview": "Oracle PeopleSoftのPeopleSoft Enterprise FIN General Ledger Brazil製品（コンポーネント：General Ledger）に脆弱性があります。影響を受けるサポート対象バージョンは9.1です。容易に悪用可能な脆弱性により、PeopleSoft",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

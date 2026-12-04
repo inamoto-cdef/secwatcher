@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-04 05:54:12",
+  "last_updated": "2026-12-04 19:32:33",
   "items": [
     {
-      "original_title": "SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000186.html",
+      "original_title": "マイクロソフトのMicrosoft Game Development Kitにおけるヒープベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046592.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T14:22+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "SHIRASAGI Projectが提供するSHIRASAGIには、次の脆弱性が存在します。<ul><li>サーバサイドリクエストフォージェリ（CWE-918）- CVE-2026-137283</li></ul>この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報",
+      "threat_overview": "Xboxのヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できるようになる。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "TaniumのCore Contentにおける引数の挿入または変更に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046229.html",
+      "original_title": "マイクロソフトのAzure DevTest Labsにおけるスプーフィングによる認証回避に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046591.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "TaniumはCore Contentにおける引数インジェクションの脆弱性を修正しました。",
+      "threat_overview": "Azure DevTest Labsにおけるなりすましによる認証バイパスの脆弱性により、認可されていない攻撃者がネットワーク上でなりすましを行うことが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "TaniumのCore Contentにおける入力確認に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046228.html",
+      "original_title": "オラクルのMySQL Connector/Pythonにおける重要な機能に対する認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046590.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Taniumは、Core Contentにおける不適切な入力検証の脆弱性を修正しました。",
+      "threat_overview": "Oracle MySQLのMySQL Connectors製品（コンポーネント：Connector/Python）に脆弱性があります。影響を受けるサポート対象バージョンは26.7.0です。複数のプロトコルを経由したネットワークアクセスを持つ認証されていない攻撃者によって容易に悪用される脆弱性であり、",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "TaniumのEmerging Issues Contentにおける信頼できない検索パスに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046227.html",
+      "original_title": "オラクルのJD Edwards EnterpriseOne Sales Order Entryにおける情報漏えいに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046589.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Taniumは、新たに発生した問題のコンテンツにおけるローカル権限昇格の脆弱性を修正しました。",
+      "threat_overview": "Oracle JD EdwardsのJD Edwards EnterpriseOne Sales Order Entry製品（コンポーネント：Sales Order Entry）に脆弱性があります。影響を受けるサポート対象バージョンは9.2です。容易に悪用可能なこの脆弱性により、JDENET経由でネ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "TaniumのEmerging Issues Contentにおける信頼性の低い送信元の使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046226.html",
+      "original_title": "オラクルのJd Edwards Enterpriseone Operational Sourcingにおける情報漏えいに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046588.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Taniumは、新たに発見されたローカル権限昇格の脆弱性に対処しました。",
+      "threat_overview": "Oracle JD Edwards の JD Edwards EnterpriseOne Operational Sourcing 製品（コンポーネント：Operational Sourcing）に脆弱性が存在します。影響を受けるサポート対象バージョンは 9.2 です。SMTP を介してネットワーク",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのEnterprise Manager for Oracle Databaseにおけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046225.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046587.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle Enterprise Manager（コンポーネント: Core）のOracle Enterprise Manager for Oracle Database製品における脆弱性です。影響を受けるサポート対象バージョンは24.1です。容易に悪用可能な脆弱性により、HTTP経由でネットワー",
+      "threat_overview": "サンドボックス化されたプロセスがリパースポイントを作成できる場合に権限昇格の脆弱性が存在し、これによりサンドボックスを逃れることが可能となります。この脆弱性を悪用した攻撃者は、サンドボックスを逃れて影響を受けるシステム上で権限を昇格させることができます。脆弱性を悪用するには、攻撃者が最初にシステムに",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのPeopleSoft Enterprise FIN Engineering Brazilにおける権限管理に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046224.html",
+      "original_title": "BACnet Stackにおけるリソースの枯渇に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046586.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle PeopleSoftのPeopleSoft Enterprise FIN Engineering Brazil製品（コンポーネント：Engineering）における脆弱性です。影響を受けるサポート対象バージョンは9.1です。ログオン権限を持つ権限の低い攻撃者が、PeopleSoft E",
+      "threat_overview": "BACnet Stackは組み込みシステム向けのBACnetオープンソースプロトコルスタックCライブラリです。バージョン1.4.6、1.5.2、および1.6.1以前のバージョンでは、BACnet/SCハブのLinux WebSocketサーバーが断片化されたWebSocketメッセージを接続ごとのf",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのJd Edwards Enterpriseone Homebuilderにおける情報漏えいに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046223.html",
+      "original_title": "オラクルのMySQL Routerにおけるアクセス制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046585.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle JD EdwardsのJD Edwards EnterpriseOne Homebuilder製品（コンポーネント：Homebuilder Management）に脆弱性があります。影響を受けるサポート対象バージョンは9.2です。容易に悪用可能なこの脆弱性により、JDENET経由でネッ",
+      "threat_overview": "Oracle MySQLのMySQL Router製品（コンポーネント：Router: General）に脆弱性があります。影響を受けるサポート対象バージョンは26.7.0です。複数のプロトコルを介したネットワークアクセスが可能な認証されていない攻撃者によって、容易に悪用される脆弱性であり、MySQ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのJd Edwards Enterpriseone Localizationsにおける情報漏えいに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046222.html",
+      "original_title": "オラクルのOracle E-Business Suiteにおけるアクセス制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046584.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle JD EdwardsのJD Edwards EnterpriseOne Localizations製品（コンポーネント：LATAM）に脆弱性があります。影響を受けるサポート対象バージョンは9.2です。簡単に悪用可能なこの脆弱性により、ネットワーク経由でJDENETを通じてアクセスできる",
+      "threat_overview": "Oracle E-Business SuiteのOracle Complex Maintenance, Repair and Overhaul製品（コンポーネント：LOV）における脆弱性について説明します。影響を受ける対応バージョンは12.2.3から12.2.15までです。この脆弱性は悪用が困難です",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのPeopleSoft Enterprise FIN General Ledgerにおけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046221.html",
+      "original_title": "オラクルのOracle E-Business Suiteにおけるアクセス制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046583.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T12:41+09:00",
+      "published": "2026-12-04T12:39+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,28 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle PeopleSoftのPeopleSoft Enterprise FIN General Ledger Brazil製品（コンポーネント：General Ledger）に脆弱性があります。影響を受けるサポート対象バージョンは9.1です。容易に悪用可能な脆弱性により、PeopleSoft",
+      "threat_overview": "Oracle E-Business SuiteのOracle Engineering製品（コンポーネント：変更管理）に脆弱性があります。影響を受けるサポート対象バージョンは12.2.3から12.2.15までです。簡単に悪用可能なこの脆弱性により、HTTP経由でネットワークアクセス可能な認証されていな",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 03 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabili",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
@@ -395,27 +416,6 @@
         "Medium"
       ],
       "threat_overview": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Danfoss AK-SM 8xxA Series",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 24 Nov 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-03.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

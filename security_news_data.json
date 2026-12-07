@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-07 10:01:36",
+  "last_updated": "2026-12-07 20:05:39",
   "items": [
     {
-      "original_title": "マイクロソフトのMicrosoft Game Development Kitにおけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046592.html",
+      "original_title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000190.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T14:06+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Xboxのヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できるようになる。",
+      "threat_overview": "総務省が提供する会計帳簿・収支報告書等作成ソフトには、次の脆弱性が存在します。<ul><li>クロスサイトスクリプティング（CWE-79）- CVE-2026-131907</li></ul>この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/C",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのAzure DevTest Labsにおけるスプーフィングによる認証回避に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046591.html",
+      "original_title": "Ping IdentityのPingIDMにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046624.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Azure DevTest Labsにおけるなりすましによる認証バイパスの脆弱性により、認可されていない攻撃者がネットワーク上でなりすましを行うことが可能となります。",
+      "threat_overview": "PingIDMの重要なリソースに対する不適切な権限割り当ての脆弱性により、認証済みユーザーがポリシーオブジェクトの検証を利用してIDMサーバー上で任意のスクリプトを実行できるようになります。これにより、ユーザーがアプリケーションに対して不正な操作権限を取得する可能性があります。バージョン8.1.2、",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのMySQL Connector/Pythonにおける重要な機能に対する認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046590.html",
+      "original_title": "Ping IdentityのPingIDMにおけるパーミッションの不適切な保持に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046623.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle MySQLのMySQL Connectors製品（コンポーネント：Connector/Python）に脆弱性があります。影響を受けるサポート対象バージョンは26.7.0です。複数のプロトコルを経由したネットワークアクセスを持つ認証されていない攻撃者によって容易に悪用される脆弱性であり、",
+      "threat_overview": "PingIDMにおける権限の不適切な保持の脆弱性により、権限の低いユーザーが管理対象オブジェクトのコピーを通じてフィールドレベルのアクセス制御を回避できる可能性があります。これにより、ユーザーは権限を昇格させたり、アプリケーションを不正に制御したりすることができる恐れがあります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのJD Edwards EnterpriseOne Sales Order Entryにおける情報漏えいに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046589.html",
+      "original_title": "シスコシステムズのCisco NX-OSにおけるOS コマンドインジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030128.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle JD EdwardsのJD Edwards EnterpriseOne Sales Order Entry製品（コンポーネント：Sales Order Entry）に脆弱性があります。影響を受けるサポート対象バージョンは9.2です。容易に悪用可能なこの脆弱性により、JDENET経由でネ",
+      "threat_overview": "Cisco NX-OS ソフトウェアの CLI における脆弱性により、認証済みで権限の低いローカル攻撃者が影響を受けるデバイスの基盤となるオペレーティングシステム上で任意のコマンドを実行できる可能性があります。この脆弱性は、特定の CLI コマンドの引数に対する検証が不十分であることに起因しています",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのJd Edwards Enterpriseone Operational Sourcingにおける情報漏えいに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046588.html",
+      "original_title": "シスコシステムズのCisco NX-OS等の複数製品におけるアクセス制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030127.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle JD Edwards の JD Edwards EnterpriseOne Operational Sourcing 製品（コンポーネント：Operational Sourcing）に脆弱性が存在します。影響を受けるサポート対象バージョンは 9.2 です。SMTP を介してネットワーク",
+      "threat_overview": "Cisco NX-OS ソフトウェアのブートローダーに存在する脆弱性により、対象デバイスに物理的にアクセス可能な認証されていない攻撃者、または管理者権限を持つ認証済みのローカル攻撃者が、NX-OS イメージの署名検証を回避できる可能性があります。この脆弱性は、ブートローダーの設定が安全でないことに起",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046587.html",
+      "original_title": "シスコシステムズのCisco NX-OSにおける危険なアクションで定義された権限に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030126.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "サンドボックス化されたプロセスがリパースポイントを作成できる場合に権限昇格の脆弱性が存在し、これによりサンドボックスを逃れることが可能となります。この脆弱性を悪用した攻撃者は、サンドボックスを逃れて影響を受けるシステム上で権限を昇格させることができます。脆弱性を悪用するには、攻撃者が最初にシステムに",
+      "threat_overview": "Cisco NX-OSソフトウェアの脆弱性により、認証されたローカルの攻撃者がBashシェルにアクセスできる権限を持っている場合、影響を受けるデバイス上でルート権限として任意のコードを実行できる可能性があります。この脆弱性は、Bashシェルからコマンドを実行する際のセキュリティ制限が不十分であること",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "BACnet Stackにおけるリソースの枯渇に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046586.html",
+      "original_title": "シスコシステムズのCisco NX-OSにおけるNULL ポインタデリファレンスに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030125.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "BACnet Stackは組み込みシステム向けのBACnetオープンソースプロトコルスタックCライブラリです。バージョン1.4.6、1.5.2、および1.6.1以前のバージョンでは、BACnet/SCハブのLinux WebSocketサーバーが断片化されたWebSocketメッセージを接続ごとのf",
+      "threat_overview": "Cisco NX-OS ソフトウェアの DHCPv6 リレーエージェントに存在する脆弱性により、認証されていないリモートの攻撃者が、影響を受けるデバイスでサービス拒否（DoS）状態を引き起こす可能性があります。この脆弱性は、DHCPv6 RELAY-REPLY メッセージ内の特定フィールドが不適切に",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのMySQL Routerにおけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046585.html",
+      "original_title": "シスコシステムズのCisco NX-OSにおけるアクセス制御の不十分な粒度に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-026294.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle MySQLのMySQL Router製品（コンポーネント：Router: General）に脆弱性があります。影響を受けるサポート対象バージョンは26.7.0です。複数のプロトコルを介したネットワークアクセスが可能な認証されていない攻撃者によって、容易に悪用される脆弱性であり、MySQ",
+      "threat_overview": "Cisco Nexus 3000シリーズスイッチおよびCisco Nexus 9000シリーズスイッチのスタンドアロンNX-OSモードにおいて、ヘルスモニタリング診断に脆弱性が存在します。この脆弱性により、認証されていない隣接する攻撃者がデバイスを予期せず再起動させ、サービス拒否（DoS）状態を引き",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのOracle E-Business Suiteにおけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046584.html",
+      "original_title": "シスコシステムズのCisco NX-OSにおけるOS コマンドインジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-026293.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle E-Business SuiteのOracle Complex Maintenance, Repair and Overhaul製品（コンポーネント：LOV）における脆弱性について説明します。影響を受ける対応バージョンは12.2.3から12.2.15までです。この脆弱性は悪用が困難です",
+      "threat_overview": "Cisco Nexus 3000シリーズスイッチおよびCisco Nexus 9000シリーズスイッチのスタンドアロンNX-OSモードにおけるソフトウェアアップグレードプロセスに存在する脆弱性により、有効な管理者資格情報を持つ認証済みのローカル攻撃者が、影響を受けるデバイスの基盤となるオペレーティン",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "オラクルのOracle E-Business Suiteにおけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046583.html",
+      "original_title": "シスコシステムズのCisco IOS XE等の複数製品における不適切な長さの値によるバッファへのアクセスに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-026292.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-04T12:39+09:00",
+      "published": "2026-12-07T11:10+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Oracle E-Business SuiteのOracle Engineering製品（コンポーネント：変更管理）に脆弱性があります。影響を受けるサポート対象バージョンは12.2.3から12.2.15までです。簡単に悪用可能なこの脆弱性により、HTTP経由でネットワークアクセス可能な認証されていな",
+      "threat_overview": "Cisco IOSソフトウェア、Cisco IOS XEソフトウェア、Cisco NX-OSソフトウェア、およびCisco Wireless LAN Controller（WLC）AireOSソフトウェアのスイッチ統合セキュリティ機能（SISF）に脆弱性が存在します。この脆弱性により、未認証の隣接す",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

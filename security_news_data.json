@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-12-08 10:28:47",
+  "last_updated": "2026-12-08 21:54:28",
   "items": [
+    {
+      "original_title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046873.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-08T14:35+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "セイコーエプソン株式会社が提供する複数のインクジェットプリンターには、次の脆弱性が存在します。<a href=\"https://cwe.mitre.org/data/definitions/476.html\" target=\"_blank\"></a><ul><li>NULLポインタ参照（CWE-47",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
     {
       "original_title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
       "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000190.html",
@@ -23,10 +44,10 @@
       ]
     },
     {
-      "original_title": "Ping IdentityのPingIDMにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046624.html",
+      "original_title": "アップルのHomeView Software等の複数製品における認証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046872.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
+      "published": "2026-12-08T12:36+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "PingIDMの重要なリソースに対する不適切な権限割り当ての脆弱性により、認証済みユーザーがポリシーオブジェクトの検証を利用してIDMサーバー上で任意のスクリプトを実行できるようになります。これにより、ユーザーがアプリケーションに対して不正な操作権限を取得する可能性があります。バージョン8.1.2、",
+      "threat_overview": "この問題は改善されたチェックにより対処されました。HomeViewソフトウェア バージョン27.2、iOS 18.7.12およびiPadOS 18.7.12、iOS 26.7.3およびiPadOS 26.7.3、iOS 27.2.1およびiPadOS 27.2.1、macOS Golden Gate",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Ping IdentityのPingIDMにおけるパーミッションの不適切な保持に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046623.html",
+      "original_title": "アップルのHomeView Software等の複数製品における過度な認証試行の不適切な制限に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046871.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
+      "published": "2026-12-08T12:36+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "PingIDMにおける権限の不適切な保持の脆弱性により、権限の低いユーザーが管理対象オブジェクトのコピーを通じてフィールドレベルのアクセス制御を回避できる可能性があります。これにより、ユーザーは権限を昇格させたり、アプリケーションを不正に制御したりすることができる恐れがあります。",
+      "threat_overview": "状態管理の改善によりロジックの問題が対処されました。この問題は、HomeViewソフトウェアバージョン27.2、iOS 18.7.12およびiPadOS 18.7.12、iOS 26.7.3およびiPadOS 26.7.3、iOS 27.2.1およびiPadOS 27.2.1、macOS Golde",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "シスコシステムズのCisco NX-OSにおけるOS コマンドインジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030128.html",
+      "original_title": "GitLab.orgのGitLabにおけるセキュリティ決定の信頼できない入力への依存に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046870.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
+      "published": "2026-12-08T12:36+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Cisco NX-OS ソフトウェアの CLI における脆弱性により、認証済みで権限の低いローカル攻撃者が影響を受けるデバイスの基盤となるオペレーティングシステム上で任意のコマンドを実行できる可能性があります。この脆弱性は、特定の CLI コマンドの引数に対する検証が不十分であることに起因しています",
+      "threat_overview": "GitLabは、GitLab EEのすべてのバージョン（19.2から19.3.9未満、19.4から19.4.8未満、および19.5から19.5.6未満）に影響する問題を修正しました。この問題は、特定の条件下で認証されたユーザーが、インスタンスレベルの設定が不適切に適用されたために管理者がロックされて",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "シスコシステムズのCisco NX-OS等の複数製品におけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030127.html",
+      "original_title": "langflowにおけるエンコードおよびエスケープに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046869.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
+      "published": "2026-12-08T12:36+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Cisco NX-OS ソフトウェアのブートローダーに存在する脆弱性により、対象デバイスに物理的にアクセス可能な認証されていない攻撃者、または管理者権限を持つ認証済みのローカル攻撃者が、NX-OS イメージの署名検証を回避できる可能性があります。この脆弱性は、ブートローダーの設定が安全でないことに起",
+      "threat_overview": "IBM Langflow OSS バージョン 1.0.0 から 1.13.0 までにおいて、不適切な入力検証の問題により、リモートの攻撃者が機密情報を取得できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "シスコシステムズのCisco NX-OSにおける危険なアクションで定義された権限に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030126.html",
+      "original_title": "langflowにおけるコードインジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046868.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
+      "published": "2026-12-08T12:36+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Cisco NX-OSソフトウェアの脆弱性により、認証されたローカルの攻撃者がBashシェルにアクセスできる権限を持っている場合、影響を受けるデバイス上でルート権限として任意のコードを実行できる可能性があります。この脆弱性は、Bashシェルからコマンドを実行する際のセキュリティ制限が不十分であること",
+      "threat_overview": "IBM Langflow OSS バージョン 1.0.0 から 1.13.0 において、認証済みのリモート攻撃者が、ASTフィルタの回避に関連するインプロセスサンドボックスの脱出に起因するコード内で使用される特殊要素の不適切な中和（コードインジェクション）によって、任意のコードを実行できる可能性があ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "シスコシステムズのCisco NX-OSにおけるNULL ポインタデリファレンスに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030125.html",
+      "original_title": "langflowにおけるコードインジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046867.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
+      "published": "2026-12-08T12:36+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Cisco NX-OS ソフトウェアの DHCPv6 リレーエージェントに存在する脆弱性により、認証されていないリモートの攻撃者が、影響を受けるデバイスでサービス拒否（DoS）状態を引き起こす可能性があります。この脆弱性は、DHCPv6 RELAY-REPLY メッセージ内の特定フィールドが不適切に",
+      "threat_overview": "IBM Langflow OSS バージョン 1.0.0 から 1.13.0 までは、不適切なコード生成の制御により、リモートの認証済み攻撃者が任意のPythonモジュールのインポート中に任意のコードを実行できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "シスコシステムズのCisco NX-OSにおけるアクセス制御の不十分な粒度に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-026294.html",
+      "original_title": "GitLab.orgのGitLabにおけるユーザ制御の鍵による認証回避に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046866.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
+      "published": "2026-12-08T12:36+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Cisco Nexus 3000シリーズスイッチおよびCisco Nexus 9000シリーズスイッチのスタンドアロンNX-OSモードにおいて、ヘルスモニタリング診断に脆弱性が存在します。この脆弱性により、認証されていない隣接する攻撃者がデバイスを予期せず再起動させ、サービス拒否（DoS）状態を引き",
+      "threat_overview": "GitLabは、GitLab EEのバージョン19.1から19.3.9未満、19.4から19.4.8未満、および19.5から19.5.6未満のすべてのバージョンに影響を与える問題を修正しました。この問題は、特定の条件下で認証されたユーザーがGitLab Duo Agent Platformを通じて、",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "シスコシステムズのCisco NX-OSにおけるOS コマンドインジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-026293.html",
+      "original_title": "PostgreSQL.orgのPostgreSQLにおける複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046865.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
+      "published": "2026-12-08T12:36+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,28 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Cisco Nexus 3000シリーズスイッチおよびCisco Nexus 9000シリーズスイッチのスタンドアロンNX-OSモードにおけるソフトウェアアップグレードプロセスに存在する脆弱性により、有効な管理者資格情報を持つ認証済みのローカル攻撃者が、影響を受けるデバイスの基盤となるオペレーティン",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "シスコシステムズのCisco IOS XE等の複数製品における不適切な長さの値によるバッファへのアクセスに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-026292.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-07T11:10+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "Cisco IOSソフトウェア、Cisco IOS XEソフトウェア、Cisco NX-OSソフトウェア、およびCisco Wireless LAN Controller（WLC）AireOSソフトウェアのスイッチ統合セキュリティ機能（SISF）に脆弱性が存在します。この脆弱性により、未認証の隣接す",
+      "threat_overview": "PostgreSQLにおける並列ワーカー間の匿名RECORD型識別子の調整に関するUse after freeの脆弱性により、データベースユーザーがデータベースを実行するオペレーティングシステムユーザーとして任意のコードを実行できる可能性があります。これは、あるプロセスが共有タプルディスクリプタを解",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

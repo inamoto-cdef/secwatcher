@@ -1,6 +1,69 @@
 {
-  "last_updated": "2026-12-09 08:57:10",
+  "last_updated": "2026-12-09 19:44:45",
   "items": [
+    {
+      "original_title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000194.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-09T14:04+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "アルファサード株式会社が提供するPowerCMSには、次の脆弱性が存在します。<ul><li>mt-wizard.cgiにおけるOSコマンドインジェクション（CWE-78）- CVE-2026-125615</li></ul>この脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000192.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-09T12:06+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "Apache OpenOfficeのインストーラには、DLLを読み込む際の検索パスに問題があり、同一ディレクトリに存在する特定のDLLを読み込んでしまう次の脆弱性が存在します。<ul><li>ファイル検索パスの制御不備（CWE-427）- CVE-2026-59264</li></ul>この脆弱性情",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000153.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-10-20T12:17+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "Lenovoが提供する複数のタブレットのAVB（Android Verified Boot）機能では、AOSP（Android Open Source Project）で公開されているテスト用の鍵をそのまま使用しています。<ul><li>脆弱な認証情報の使用（CWE-1391）- CVE-2026-",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
     {
       "original_title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
       "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046873.html",
@@ -143,69 +206,6 @@
         "Medium"
       ],
       "threat_overview": "IBM Langflow OSS バージョン 1.0.0 から 1.13.0 において、認証済みのリモート攻撃者が、ASTフィルタの回避に関連するインプロセスサンドボックスの脱出に起因するコード内で使用される特殊要素の不適切な中和（コードインジェクション）によって、任意のコードを実行できる可能性があ",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "langflowにおけるコードインジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046867.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-08T12:36+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "IBM Langflow OSS バージョン 1.0.0 から 1.13.0 までは、不適切なコード生成の制御により、リモートの認証済み攻撃者が任意のPythonモジュールのインポート中に任意のコードを実行できる可能性があります。",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "GitLab.orgのGitLabにおけるユーザ制御の鍵による認証回避に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046866.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-08T12:36+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "GitLabは、GitLab EEのバージョン19.1から19.3.9未満、19.4から19.4.8未満、および19.5から19.5.6未満のすべてのバージョンに影響を与える問題を修正しました。この問題は、特定の条件下で認証されたユーザーがGitLab Duo Agent Platformを通じて、",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "PostgreSQL.orgのPostgreSQLにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046865.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-08T12:36+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "PostgreSQLにおける並列ワーカー間の匿名RECORD型識別子の調整に関するUse after freeの脆弱性により、データベースユーザーがデータベースを実行するオペレーティングシステムユーザーとして任意のコードを実行できる可能性があります。これは、あるプロセスが共有タプルディスクリプタを解",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

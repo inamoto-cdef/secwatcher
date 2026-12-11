@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-11 01:29:37",
+  "last_updated": "2026-12-11 17:21:43",
   "items": [
     {
-      "original_title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000184.html",
+      "original_title": "JP1/Integrated Management 3、JP1/Integrated Management 2およびJP1/Integrated Managementにおける複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047502.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-01T12:11+09:00",
+      "published": "2026-12-11T15:50+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "シックス・アパート株式会社が提供するMovable Typeには、次の脆弱性が存在します。<ul><li>mt-wizard.cgiにおけるOSコマンドインジェクション（CWE-78）- CVE-2026-125615</li></ul>開発者によると、本脆弱性を悪用した攻撃が既に確認されているとの",
+      "threat_overview": "JP1/Integrated Management 3、JP1/Integrated Management 2およびJP1/Integrated Managementに脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Siemens製品に対するアップデート（2026年12月）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045870.html",
+      "original_title": "JP1/File Transmission Server/FTPにおける脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047501.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T11:46+09:00",
+      "published": "2026-12-11T15:50+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "新規：13件<ul><li><a href=\"https://cert-portal.siemens.com/productcert/html/ssa-008010.html\" target=\"_blank\">SSA-008010: Improper Checksum Verification Vu",
+      "threat_overview": "JP1/File Transmission Server/FTPに脆弱性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月08日）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047193.html",
+      "original_title": "JP1/File Transmission Server/FTPにおける脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047500.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-10T16:45+09:00",
+      "published": "2026-12-11T15:50+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。\n\n新規：9件<ul><li><a href=\"https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01\" target=",
+      "threat_overview": "JP1/File Transmission Server/FTPに脆弱性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047192.html",
+      "original_title": "JP1/IT Desktop Management 2 における複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047499.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-10T16:44+09:00",
+      "published": "2026-12-11T15:50+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "<ul><li><a href=\"https://kb.cert.org/vuls/id/691395\" target=\"_blank\">Vulnerability Note VU#691395 Heap-based buffer overflow in orjson can lead to out",
+      "threat_overview": "JP1/IT Desktop Management 2 に脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "LinuxのLinux Kernelにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-023098.html",
+      "original_title": "JP1/SNMP System Observerにおける脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047498.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-07-10T10:23+09:00",
+      "published": "2026-12-11T15:34+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Linuxカーネルにおいて、以下の脆弱性が解決されました：bpfに関する、RCUグレース期間後にreuseportのcBPFプログラムを解放する不具合です。Eulgyu Kim氏がクラッシュを再現手順付きで報告しました[0]。再現手順では、UDP reuseportグループをcBPFプログラムで設定",
+      "threat_overview": "JP1/SNMP System Observerに脆弱性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000193.html",
+      "original_title": "Hitachi Advanced DatabaseにおけるApache Thriftの脆弱性（CVE-2026-55969）",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047497.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-10T12:07+09:00",
+      "published": "2026-12-11T15:34+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Stichting NLnet Labsが提供するUnboundには、次の脆弱性が存在します。<ul><li>解放済みメモリの使用（CWE-416）- CVE-2026-129554</li></ul>この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPC",
+      "threat_overview": "Hitachi Advanced Databaseが利用するApache Thriftに，整数オーバーフローの脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Apache Software FoundationのApache OFBizにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047191.html",
+      "original_title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-031532.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-09T18:16+09:00",
+      "published": "2026-09-03T14:54+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Apache OFBiz 24.09 のすべてのプラットフォームにおけるパーティマネージャのサービスクレジット機能には、直接リクエスト（「強制ブラウジング」）により、パーティマネージャアプリケーションへの閲覧権限を持つ認証済みユーザーが createServiceCredit サービスを介して任意の",
+      "threat_overview": "株式会社キーエンスが提供するXG VisionTerminal、XG-X VisionTerminal、LJ Series Terminal-SoftwareおよびWI Series Terminal-Softwareには、次の脆弱性が存在します。<a href=\"http://cwe.mitre.",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "MongoDB Inc.のPython Driver (PyMongo)におけるログファイルからの情報漏えいに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047190.html",
+      "original_title": "HiRDBにおける複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047496.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-09T18:16+09:00",
+      "published": "2026-12-11T15:16+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "MongoDB Pythonドライバにおける資格情報処理の脆弱性により、プライベートキーの情報を保護する設定オプションの値が、ドライバオブジェクトがテキストに変換された際に埋め込みアプリケーション自身の出力およびログ記録に平文で書き込まれてしまいます。出力を読み取ることができる者は資格情報を取得する",
+      "threat_overview": "HiRDBのHiRDB OLE DBプロバイダにヒープバッファオーバーフローの脆弱性が存在します。\nHiRDBのHiRDBデータプロバイダ for .NET Frameworkにスタックバッファオーバーフローおよびヒープバッファオーバーフローの脆弱性が存在します。\nなお，HiRDB OLE DBプロ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Node.js Foundationのundiciにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047189.html",
+      "original_title": "HiRDBにおける複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047495.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-09T18:16+09:00",
+      "published": "2026-12-11T15:16+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "undiciはNode.js用のHTTPクライアントです。バージョン7.17.0から7.30.3および8.0.0から8.14.0において、キャッシュインターセプターを共有キャッシュとともに使用し、stale-while-revalidateの期間内にレスポンスを提供する場合、バックグラウンドで格納さ",
+      "threat_overview": "HiRDBのODBCドライバにスタックバッファオーバーフローおよびヒープバッファオーバーフローの脆弱性が存在します。\nなお，ODBCドライバを使用している場合のみ本脆弱性に該当します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GitLab.orgのGitLabにおける不正な認証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047188.html",
+      "original_title": "HiRDBにおける脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047494.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-09T18:16+09:00",
+      "published": "2026-12-11T15:16+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,196 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "GitLabは、GitLab CE/EEの19.2から19.4.11未満、19.5から19.5.9未満、19.6から19.6.2未満の全バージョンに影響する問題を修正しました。この問題は、特定の条件下で、ファイングレインドパーソナルアクセストークンを持つ認証ユーザーがトークンのスコープ外のプロジェク",
+      "threat_overview": "HiRDBにOSコマンドインジェクションの脆弱性が存在します。",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<div class=\"OutlineElement Ltr SCXW266414493 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vu",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Systerel S2OPC",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-06.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Sunhillo Sureline",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-05.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Dynon SkyView HDX EFIS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-03.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Sungrow Logger1000A",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-04.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-02.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary<",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-344-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "source": "CISA KEV Catalog",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<h2><strong>Purpose</strong></h2>\n<p>CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
@@ -227,195 +416,6 @@
         "Medium"
       ],
       "threat_overview": "<p>CISA has added six new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilitie",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Siemens Industrial Edge Management Pro/Virtual",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-07-2.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Siemens Mendix OIDC Provider",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-08-3.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "CEFALY Connected",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-01-2.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Siemens Mendix Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-09-2.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Siemens Industrial Edge",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-06-2.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Schneider Electric Oracle Java SE and OpenJDK",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-04-2.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Siemens Desigo CC, Siveillance Control",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05-2.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Hitachi Energy RTU500 series CMU",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-03-2.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "CISA Malcolm",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-      "source": "CISA KEV Catalog",
-      "published": "Tue, 08 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-02-2.json\"><strong>View CSAF</strong></a></p>\n<h2>Summar",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

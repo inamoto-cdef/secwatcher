@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-12 11:14:06",
+  "last_updated": "2026-12-13 02:49:16",
   "items": [
     {
-      "original_title": "JP1/Integrated Management 3、JP1/Integrated Management 2およびJP1/Integrated Managementにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047502.html",
+      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおけるサービス拒否の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047782.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:50+09:00",
+      "published": "2026-12-11T20:16+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "JP1/Integrated Management 3、JP1/Integrated Management 2およびJP1/Integrated Managementに脆弱性が存在します。",
+      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにサービス拒否の脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "JP1/File Transmission Server/FTPにおける脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047501.html",
+      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける認可の欠如の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047781.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:50+09:00",
+      "published": "2026-12-11T20:16+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "JP1/File Transmission Server/FTPに脆弱性があります。",
+      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderに認可の欠如の脆弱性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "JP1/File Transmission Server/FTPにおける脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047500.html",
+      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおけるアクセス制御不備の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047780.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:50+09:00",
+      "published": "2026-12-11T20:16+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "JP1/File Transmission Server/FTPに脆弱性があります。",
+      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにアクセス制御不備の脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "JP1/IT Desktop Management 2 における複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047499.html",
+      "original_title": "Hitachi Advanced Databaseにおける認証情報検証不備の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047779.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:50+09:00",
+      "published": "2026-12-11T20:16+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "JP1/IT Desktop Management 2 に脆弱性が存在します。",
+      "threat_overview": "Hitachi Advanced Databaseに認証情報検証不備の脆弱性が存在します。\nKeycloak認証機能を使用している場合に影響を受けます。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "JP1/SNMP System Observerにおける脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047498.html",
+      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける認証バイパスの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047778.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:34+09:00",
+      "published": "2026-12-11T20:16+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "JP1/SNMP System Observerに脆弱性があります。",
+      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderに認証バイパスの脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Advanced DatabaseにおけるApache Thriftの脆弱性（CVE-2026-55969）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047497.html",
+      "original_title": "JP1/Automatic Job Management System 3 - Managerにおける複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047777.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:34+09:00",
+      "published": "2026-12-11T20:01+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced Databaseが利用するApache Thriftに，整数オーバーフローの脆弱性が存在します。",
+      "threat_overview": "JP1/Automatic Job Management System 3 - Managerに脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-031532.html",
+      "original_title": "JP1製品における複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047776.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-09-03T14:54+09:00",
+      "published": "2026-12-11T20:01+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "株式会社キーエンスが提供するXG VisionTerminal、XG-X VisionTerminal、LJ Series Terminal-SoftwareおよびWI Series Terminal-Softwareには、次の脆弱性が存在します。<a href=\"http://cwe.mitre.",
+      "threat_overview": "JP1製品に脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "HiRDBにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047496.html",
+      "original_title": "Hitachi Advanced Databaseにおけるサーバ上のファイルの不正な書込みの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047775.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:16+09:00",
+      "published": "2026-12-11T20:01+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "HiRDBのHiRDB OLE DBプロバイダにヒープバッファオーバーフローの脆弱性が存在します。\nHiRDBのHiRDBデータプロバイダ for .NET Frameworkにスタックバッファオーバーフローおよびヒープバッファオーバーフローの脆弱性が存在します。\nなお，HiRDB OLE DBプロ",
+      "threat_overview": "Hitachi Advanced Databaseのサーバ上へ不正にファイルを書き込まれる脆弱性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "HiRDBにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047495.html",
+      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける不適切なファイルアクセス権設定の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047774.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:16+09:00",
+      "published": "2026-12-11T20:01+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "HiRDBのODBCドライバにスタックバッファオーバーフローおよびヒープバッファオーバーフローの脆弱性が存在します。\nなお，ODBCドライバを使用している場合のみ本脆弱性に該当します。",
+      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderに不適切なファイルアクセス権設定の脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "HiRDBにおける脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047494.html",
+      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data BinderにおけるOSコマンド・インジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047773.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T15:16+09:00",
+      "published": "2026-12-11T20:01+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "HiRDBにOSコマンドインジェクションの脆弱性が存在します。",
+      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data BinderにOSコマンド・インジェクションの脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

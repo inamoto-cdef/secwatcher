@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-14 08:32:30",
+  "last_updated": "2026-12-14 21:53:59",
   "items": [
     {
-      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおけるサービス拒否の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047782.html",
+      "original_title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047931.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:16+09:00",
+      "published": "2026-12-14T15:58+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにサービス拒否の脆弱性が存在します。",
+      "threat_overview": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。\n\n新規：7件<ul><li><a href=\"https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01\" target=",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける認可の欠如の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047781.html",
+      "original_title": "JetBrainsのTeamCityにおけるユーザ制御の鍵による認証回避に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047930.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:16+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderに認可の欠如の脆弱性があります。",
+      "threat_overview": "JetBrains TeamCityの2026.3より前、2026.2.3より前、2026.1.7より前のバージョンにおいて、エージェント登録中の認証バイパスを悪用することで、認可されたビルドエージェントを乗っ取ることが可能でした。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおけるアクセス制御不備の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047780.html",
+      "original_title": "MongoDB Inc.のJDBC Driverにおけるオープンリダイレクトの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047929.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:16+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにアクセス制御不備の脆弱性が存在します。",
+      "threat_overview": "Atlas SQL JDBCドライバーの認証コンポーネントにはURIリダイレクションの脆弱性が存在します。対話型サインインフロー中に、ドライバーは指示されたリモートエンドポイントから提供されたエンドポイントアドレスをスキームの検証なしに受け入れ、生成されたアドレスをローカルのデフォルトプロトコルハン",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Advanced Databaseにおける認証情報検証不備の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047779.html",
+      "original_title": "ggml.aiのllama.cppにおける境界外読み取りに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047928.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:16+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced Databaseに認証情報検証不備の脆弱性が存在します。\nKeycloak認証機能を使用している場合に影響を受けます。",
+      "threat_overview": "b2731以前のllama.cppには、llama_model_loaderに境界外読み取りの脆弱性が含まれており、攻撃者が細工されたGGUFテンソルオフセットを介してマッピングされたモデルファイルの外側のメモリを読み取ることが可能です。攻撃者は、任意の64ビットテンソルオフセットを持つ細工されたま",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける認証バイパスの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047778.html",
+      "original_title": "ggml.aiのllama.cppにおける境界外読み取りに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047927.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:16+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderに認証バイパスの脆弱性が存在します。",
+      "threat_overview": "b5649以前のllama.cppには、llama_vocab::impl::print_info()にヒープの範囲外読み取りの脆弱性があり、大きすぎる特別なトークンIDを使用することで攻撃者がモデルの読み込みをクラッシュさせる可能性があります。攻撃者は、短いtokenizer.ggml.token",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "JP1/Automatic Job Management System 3 - Managerにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047777.html",
+      "original_title": "マイクロソフトのMicrosoft 365 Copilotにおける信頼できないポインタデリファレンスに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047926.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:01+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "JP1/Automatic Job Management System 3 - Managerに脆弱性が存在します。",
+      "threat_overview": "Microsoft Windows コーデックライブラリにおける信頼されていないポインタの逆参照によって、権限のない攻撃者がネットワーク経由で情報を漏洩させる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "JP1製品における複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047776.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるパスの等価性の不適切な解決に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047925.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:01+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "JP1製品に脆弱性が存在します。",
+      "threat_overview": "Microsoft Internet Information Services におけるパス同値性の不適切な解決により、認可されていない攻撃者がネットワーク経由でコードを実行できる問題があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Advanced Databaseにおけるサーバ上のファイルの不正な書込みの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047775.html",
+      "original_title": "Electronのelectronにおけるクロスサイトリクエストフォージェリの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047924.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:01+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced Databaseのサーバ上へ不正にファイルを書き込まれる脆弱性があります。",
+      "threat_overview": "Electronは、JavaScript、HTML、CSSを使用してクロスプラットフォームのデスクトップアプリケーションを作成するためのフレームワークです。バージョン42.11.3、43.7.0、44.3.0、および45.0.0-alpha.6以前では、リンクから新しいウィンドウで開かれたページを、",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける不適切なファイルアクセス権設定の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047774.html",
+      "original_title": "Electronのelectronにおける認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047923.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:01+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderに不適切なファイルアクセス権設定の脆弱性が存在します。",
+      "threat_overview": "ElectronはJavaScript、HTML、およびCSSを使用してクロスプラットフォームのデスクトップアプリケーションを作成するためのフレームワークです。バージョン42.11.1、43.5.1、44.1.1、および45.0.0-alpha.4より前のバージョンでは、chrome.tabs.qu",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data BinderにおけるOSコマンド・インジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047773.html",
+      "original_title": "Electronのelectronにおける同一生成元ポリシー違反に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047922.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-11T20:01+09:00",
+      "published": "2026-12-14T15:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Advanced DatabaseおよびHitachi Advanced Data BinderにOSコマンド・インジェクションの脆弱性が存在します。",
+      "threat_overview": "Electronは、JavaScript、HTML、およびCSSを使用してクロスプラットフォームのデスクトップアプリケーションを作成するためのフレームワークです。バージョン42.11.9、43.7.6、44.5.0、および45.0.0-alpha.13より前のバージョンでは、一部のクロスオリジンif",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

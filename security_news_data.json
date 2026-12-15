@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-14 21:53:59",
+  "last_updated": "2026-12-15 19:37:14",
   "items": [
     {
-      "original_title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047931.html",
+      "original_title": "ggml.aiのllama.cppにおける配列インデックスの検証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048228.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:58+09:00",
+      "published": "2026-12-15T14:48+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。\n\n新規：7件<ul><li><a href=\"https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01\" target=",
+      "threat_overview": "b3701以前のllama.cppには、llama_decode_internalおよびllama_encode_internalで境界外読み取りの脆弱性が存在します。この脆弱性により、リモートの認証されていない攻撃者が検証されていないトークンIDを供給し、メモリを読み取ることが可能です。攻撃者はl",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "JetBrainsのTeamCityにおけるユーザ制御の鍵による認証回避に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047930.html",
+      "original_title": "DevolutionsのDevolutions Serverにおける情報漏えいに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048227.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "JetBrains TeamCityの2026.3より前、2026.2.3より前、2026.1.7より前のバージョンにおいて、エージェント登録中の認証バイパスを悪用することで、認可されたビルドエージェントを乗っ取ることが可能でした。",
+      "threat_overview": "Devolutions Server 2026.3.5.0およびそれ以前のバージョンにおいて、データソース設定APIの認可が欠如しているため、認証された非管理者ユーザーが細工されたAPIリクエストを通じて統合シークレットを漏洩させる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "MongoDB Inc.のJDBC Driverにおけるオープンリダイレクトの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047929.html",
+      "original_title": "GitLab.orgのGitLabにおける不正な認証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048226.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Atlas SQL JDBCドライバーの認証コンポーネントにはURIリダイレクションの脆弱性が存在します。対話型サインインフロー中に、ドライバーは指示されたリモートエンドポイントから提供されたエンドポイントアドレスをスキームの検証なしに受け入れ、生成されたアドレスをローカルのデフォルトプロトコルハン",
+      "threat_overview": "GitLabは、GitLab EEの19.1から19.4.12未満、19.5から19.5.10未満、および19.6から19.6.3未満のすべてのバージョンに影響する問題を修正しました。この問題は、特定の条件下で限定された権限を持つ認証ユーザーが、不正な認可チェックによりコンプライアンスフレームワーク",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "ggml.aiのllama.cppにおける境界外読み取りに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047928.html",
+      "original_title": "GitLab.orgのGitLabにおける認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048225.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "b2731以前のllama.cppには、llama_model_loaderに境界外読み取りの脆弱性が含まれており、攻撃者が細工されたGGUFテンソルオフセットを介してマッピングされたモデルファイルの外側のメモリを読み取ることが可能です。攻撃者は、任意の64ビットテンソルオフセットを持つ細工されたま",
+      "threat_overview": "GitLabは、GitLab CE/EEのすべてのバージョン（14.0から19.3.9未満、19.4から19.4.8未満、および19.5から19.5.6未満）に影響する問題を修正しました。この問題は特定の条件下で認証されたユーザーが適切な権限を持っていないにもかかわらず、不適切な認可チェックによりロ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "ggml.aiのllama.cppにおける境界外読み取りに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047927.html",
+      "original_title": "GitLab.orgのGitLabにおける保存または転送前の重要な情報の削除に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048224.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "b5649以前のllama.cppには、llama_vocab::impl::print_info()にヒープの範囲外読み取りの脆弱性があり、大きすぎる特別なトークンIDを使用することで攻撃者がモデルの読み込みをクラッシュさせる可能性があります。攻撃者は、短いtokenizer.ggml.token",
+      "threat_overview": "GitLabは、GitLab EEのバージョン10.7.0から19.4.12未満、19.5から19.5.10未満、および19.6から19.6.3未満のすべてのバージョンに影響する問題を修正しました。この問題は、特定の条件下で認証されていないユーザーが保護されたブランチ設定における認可チェックが欠如し",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft 365 Copilotにおける信頼できないポインタデリファレンスに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047926.html",
+      "original_title": "GitLab.orgのGitLabにおける不正な認証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048223.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Microsoft Windows コーデックライブラリにおける信頼されていないポインタの逆参照によって、権限のない攻撃者がネットワーク経由で情報を漏洩させる可能性があります。",
+      "threat_overview": "GitLabは、GitLab EEのバージョン19.2以降19.4.12未満、19.5以降19.5.10未満、19.6以降19.6.3未満に影響する問題を修正しました。この問題は特定の条件下で、認証されたユーザーが管理者によってロックされたGitLab Duoの可用性設定を認可チェックの欠如により上",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるパスの等価性の不適切な解決に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047925.html",
+      "original_title": "GitLab.orgのGitLabにおける不正な認証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048222.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Microsoft Internet Information Services におけるパス同値性の不適切な解決により、認可されていない攻撃者がネットワーク経由でコードを実行できる問題があります。",
+      "threat_overview": "GitLabは、GitLab EEの18.8から19.4.12未満、19.5から19.5.10未満、および19.6から19.6.3未満のすべてのバージョンに影響する問題を修正しました。この問題は特定の条件下で、認証済みユーザーがグループベースのアクセスルールによって制限されているGitLab Duo",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Electronのelectronにおけるクロスサイトリクエストフォージェリの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047924.html",
+      "original_title": "マイクロソフトのAzure CycleCloudにおけるパストラバーサルの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048221.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Electronは、JavaScript、HTML、CSSを使用してクロスプラットフォームのデスクトップアプリケーションを作成するためのフレームワークです。バージョン42.11.3、43.7.0、44.3.0、および45.0.0-alpha.6以前では、リンクから新しいウィンドウで開かれたページを、",
+      "threat_overview": "Azure CycleCloudにおける制限されたディレクトリへのパス名の不適切な制限（「パストラバーサル」）により、未認証の攻撃者がネットワークを介して情報を漏洩させる可能性がある脆弱性です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Electronのelectronにおける認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047923.html",
+      "original_title": "GitLab.orgのGitLabにおける認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048220.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "ElectronはJavaScript、HTML、およびCSSを使用してクロスプラットフォームのデスクトップアプリケーションを作成するためのフレームワークです。バージョン42.11.1、43.5.1、44.1.1、および45.0.0-alpha.4より前のバージョンでは、chrome.tabs.qu",
+      "threat_overview": "GitLabは、GitLab CE/EEのすべてのバージョン（13.8から19.3.9未満、19.4から19.4.8未満、19.5から19.5.6未満）に影響する問題を修正しました。この問題は特定の条件下で、認証済みユーザーが本来アクセス権限のないNuGetパッケージのメタデータを読み取れるという欠",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Electronのelectronにおける同一生成元ポリシー違反に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047922.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048219.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-14T15:08+09:00",
+      "published": "2026-12-15T14:47+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,28 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Electronは、JavaScript、HTML、およびCSSを使用してクロスプラットフォームのデスクトップアプリケーションを作成するためのフレームワークです。バージョン42.11.9、43.7.6、44.5.0、および45.0.0-alpha.13より前のバージョンでは、一部のクロスオリジンif",
+      "threat_overview": "Microsoft XPSドキュメントコンバーターにおけるヒープベースのバッファオーバーフローの脆弱性により、未承認の攻撃者がネットワーク経由でコードを実行できる可能性があります。",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "source": "CISA KEV Catalog",
+      "published": "Mon, 14 Dec 26 12:00:00 +0000",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "CISA KEV Catalog",
+        "Medium"
+      ],
+      "threat_overview": "<p>This <a href=\"https://cyber.gouv.fr/en/publications/jointly-led-international-publications/statement-on-strengthening-small-and-medium-sized-enterp",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
@@ -395,27 +416,6 @@
         "Medium"
       ],
       "threat_overview": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-344-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "source": "CISA KEV Catalog",
-      "published": "Thu, 10 Dec 26 12:00:00 +0000",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "CISA KEV Catalog",
-        "Medium"
-      ],
-      "threat_overview": "<p><strong>Update December 11, 2026</strong>:</p>\n<p><em>CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

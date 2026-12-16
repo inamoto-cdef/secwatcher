@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-16 13:57:32",
+  "last_updated": "2026-12-17 00:53:42",
   "items": [
     {
-      "original_title": "ggml.aiのllama.cppにおける配列インデックスの検証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048228.html",
+      "original_title": "Hinemosにおける認証不備の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000200.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:48+09:00",
+      "published": "2026-12-16T16:19+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "b3701以前のllama.cppには、llama_decode_internalおよびllama_encode_internalで境界外読み取りの脆弱性が存在します。この脆弱性により、リモートの認証されていない攻撃者が検証されていないトークンIDを供給し、メモリを読み取ることが可能です。攻撃者はl",
+      "threat_overview": "株式会社NTTデータ先端技術が提供するHinemosには、次の脆弱性が存在します。<ul><li>重要な機能に対する認証の欠如（CWE-306）- CVE-2026-142765</li></ul>この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCER",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "DevolutionsのDevolutions Serverにおける情報漏えいに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048227.html",
+      "original_title": "日立ディスクアレイシステムにおけるSVP 脆弱性対策について　(2026年10月分)",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048453.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
+      "published": "2026-12-16T13:43+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Devolutions Server 2026.3.5.0およびそれ以前のバージョンにおいて、データソース設定APIの認可が欠如しているため、認証された非管理者ユーザーが細工されたAPIリクエストを通じて統合シークレットを漏洩させる可能性があります。",
+      "threat_overview": "Microsoft製品に対して、以下に示す脆弱性が公開されました。\n[脆弱性の内容]\n<ol><li>Windows クライアント ライセンス サービスの特権の昇格の脆弱性 (CVE-2026-100201)</li><li>Windows Message Queuing Queue Manager",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GitLab.orgのGitLabにおける不正な認証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048226.html",
+      "original_title": "マイクロソフトのHEVC ビデオ拡張機能等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048452.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
+      "published": "2026-12-16T12:54+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "GitLabは、GitLab EEの19.1から19.4.12未満、19.5から19.5.10未満、および19.6から19.6.3未満のすべてのバージョンに影響する問題を修正しました。この問題は、特定の条件下で限定された権限を持つ認証ユーザーが、不正な認可チェックによりコンプライアンスフレームワーク",
+      "threat_overview": "Microsoft Windows Codecs ライブラリのヒープベースのバッファオーバーフローにより、不正な攻撃者がローカルでコードを実行する可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GitLab.orgのGitLabにおける認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048225.html",
+      "original_title": "マイクロソフトのRaw 画像拡張機能におけるバッファオーバーリードの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048451.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
+      "published": "2026-12-16T12:54+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "GitLabは、GitLab CE/EEのすべてのバージョン（14.0から19.3.9未満、19.4から19.4.8未満、および19.5から19.5.6未満）に影響する問題を修正しました。この問題は特定の条件下で認証されたユーザーが適切な権限を持っていないにもかかわらず、不適切な認可チェックによりロ",
+      "threat_overview": "Windows Raw Image Extension のバッファオーバーリードにより、不正な攻撃者がローカルで情報を漏洩させる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GitLab.orgのGitLabにおける保存または転送前の重要な情報の削除に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048224.html",
+      "original_title": "マイクロソフトのRaw 画像拡張機能におけるヒープベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048450.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
+      "published": "2026-12-16T12:54+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "GitLabは、GitLab EEのバージョン10.7.0から19.4.12未満、19.5から19.5.10未満、および19.6から19.6.3未満のすべてのバージョンに影響する問題を修正しました。この問題は、特定の条件下で認証されていないユーザーが保護されたブランチ設定における認可チェックが欠如し",
+      "threat_overview": "Windows Raw Image Extension におけるヒープベースのバッファオーバーフローにより、不正な攻撃者がネットワーク経由でコードを実行する可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GitLab.orgのGitLabにおける不正な認証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048223.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における無効なポインタや参照の解放に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048449.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
+      "published": "2026-12-16T12:54+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "GitLabは、GitLab EEのバージョン19.2以降19.4.12未満、19.5以降19.5.10未満、19.6以降19.6.3未満に影響する問題を修正しました。この問題は特定の条件下で、認証されたユーザーが管理者によってロックされたGitLab Duoの可用性設定を認可チェックの欠如により上",
+      "threat_overview": "Windows Hyper-Vにおける無効なポインタまたは参照の解放により、認可された攻撃者がローカルでコードを実行できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GitLab.orgのGitLabにおける不正な認証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048222.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048448.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
+      "published": "2026-12-16T12:54+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,49 +142,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "GitLabは、GitLab EEの18.8から19.4.12未満、19.5から19.5.10未満、および19.6から19.6.3未満のすべてのバージョンに影響する問題を修正しました。この問題は特定の条件下で、認証済みユーザーがグループベースのアクセスルールによって制限されているGitLab Duo",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "マイクロソフトのAzure CycleCloudにおけるパストラバーサルの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048221.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "Azure CycleCloudにおける制限されたディレクトリへのパス名の不適切な制限（「パストラバーサル」）により、未認証の攻撃者がネットワークを介して情報を漏洩させる可能性がある脆弱性です。",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "GitLab.orgのGitLabにおける認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048220.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "GitLabは、GitLab CE/EEのすべてのバージョン（13.8から19.3.9未満、19.4から19.4.8未満、19.5から19.5.6未満）に影響する問題を修正しました。この問題は特定の条件下で、認証済みユーザーが本来アクセス権限のないNuGetパッケージのメタデータを読み取れるという欠",
+      "threat_overview": "Windows Hyper-VのUse after freeの脆弱性により、認可された攻撃者がローカルでコードを実行できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
@@ -192,9 +150,9 @@
     },
     {
       "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048219.html",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048447.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-15T14:47+09:00",
+      "published": "2026-12-16T12:54+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +163,49 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Microsoft XPSドキュメントコンバーターにおけるヒープベースのバッファオーバーフローの脆弱性により、未承認の攻撃者がネットワーク経由でコードを実行できる可能性があります。",
+      "threat_overview": "Windows Hyper-Vのヒープベースのバッファオーバーフローにより、認証された攻撃者がローカルでコードを実行できる可能性があります。",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における二重解放に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048446.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-16T12:54+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "Windows の暗号化サービスにおけるダブルフリーの脆弱性により、権限を持つ攻撃者がローカルでコードを実行する可能性があります。",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品における競合状態に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048445.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-16T12:54+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "不適切な同期による共有リソースの同時実行（「競合状態」）の脆弱性がWindows Hyper-Vに存在し、認可された攻撃者がローカルで権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

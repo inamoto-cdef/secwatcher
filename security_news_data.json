@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-17 12:05:17",
+  "last_updated": "2026-12-17 19:49:08",
   "items": [
     {
-      "original_title": "日立ディスクアレイシステムにおけるSVP 脆弱性対策について　(2026年10月分)",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048453.html",
+      "original_title": "SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048645.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T13:43+09:00",
+      "published": "2026-12-17T16:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Microsoft製品に対して、以下に示す脆弱性が公開されました。\n[脆弱性の内容]\n<ol><li>Windows クライアント ライセンス サービスの特権の昇格の脆弱性 (CVE-2026-100201)</li><li>Windows Message Queuing Queue Manager",
+      "threat_overview": "<ul><li><a href=\"https://kb.cert.org/vuls/id/690630\" target=\"_blank\">Vulnerability Note VU#690630 Multiple vulnerabilities identified in SmartOS versi",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "複数の ZyXEL 製品における認証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2022/JVNDB-2022-007481.html",
+      "original_title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048644.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2023-07-14T17:38+09:00",
+      "published": "2026-12-17T16:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "USG40 ファームウェア、USG40W ファームウェア、USG60 ファームウェア等複数の ZyXEL 製品には、認証に関する脆弱性が存在します。",
+      "threat_overview": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。\n\n新規：19件<ul><li><a href=\"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01\" target",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品における入力確認に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-015290.html",
+      "original_title": "SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048643.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2023-12-27T12:15+09:00",
+      "published": "2026-12-17T16:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品には、HTTP trailer ヘッダを正しく解析しないため、入力確認に関する脆弱性が存在します。",
+      "threat_overview": "<ul><li><a href=\"https://kb.cert.org/vuls/id/368168\" target=\"_blank\">Vulnerability Note VU#368168 Multiple versions of SmartOS contain an OS command i",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Argo Project Authors の Argo CD における重要な機能に対する認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-008496.html",
+      "original_title": "Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048642.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2024-09-20T09:06+09:00",
+      "published": "2026-12-17T16:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Argo Project Authors の Argo CD には、重要な機能に対する認証の欠如に関する脆弱性が存在します。",
+      "threat_overview": "The Apache Software Foundationから、Apache Tomcatの17件の脆弱性に関するアドバイザリが公開されました。\n<ul><li><a href=\"https://tomcat.apache.org/security-11.html#Fixed_in_Apache_",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Liferay の Digital Experience Platform におけるオープンリダイレクトの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-014426.html",
+      "original_title": "MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048641.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2024-12-12T10:35+09:00",
+      "published": "2026-12-17T16:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Liferay の Digital Experience Platform には、オープンリダイレクトの脆弱性が存在します。",
+      "threat_overview": "<ul><li><a href=\"https://kb.cert.org/vuls/id/171529\" target=\"_blank\">Vulnerability Note VU#171529 MediaTek WiFi AP driver heap buffer overflow in 802.",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品におけるエンコードおよびエスケープに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-006246.html",
+      "original_title": "マイクロソフトの.NET SDK等の複数製品におけるシステム構成または設定の外部制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048640.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2024-08-23T11:33+09:00",
+      "published": "2026-12-17T13:44+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品には、エンコードおよびエスケープに関する脆弱性が存在します。",
+      "threat_overview": "不適切なアクセス制御により、.NET VSTest CLIで認証された攻撃者がローカルで権限を昇格する可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "エンタープライズサーバEP8000ハードウェア マネジメント コンソール(HWMC)製品における脆弱性(CVE-2025-49796他)について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-007525.html",
+      "original_title": "マイクロソフトのAzure Storage Blobsにおけるクロスサイトリクエストフォージェリの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048639.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-03-17T16:30+09:00",
+      "published": "2026-12-17T13:44+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "ハードウェア マネジメント コンソール(HWMC)およびHRL3(*1)のHWMCコード(*2)に関するセキュリティ問題を修正しました。\n対象製品、および詳細は、次項に記載の対象製品、およびCVEを参照してください。\n\n*1HRL(HA Reset feature for LPAR)：系切替機構を搭",
+      "threat_overview": "Azure Storage Libraryに存在するクロスサイトリクエストフォージェリ（CSRF）の脆弱性により、未認証の攻撃者がネットワークを介してセキュリティ機能を回避できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Liferay の Digital Experience Platform および Liferay Portal におけるクロスサイトスクリプティングの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-022303.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における型の取り違えに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048638.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2025-12-18T16:32+09:00",
+      "published": "2026-12-17T13:44+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Liferay の Digital Experience Platform および Liferay Portal には、クロスサイトスクリプティングの脆弱性が存在します。",
+      "threat_overview": "クライアントサーバーランタイムサブシステム（CSRSS）において互換性のない型を使用すること（「型の混乱」）によりリソースにアクセスし、認可された攻撃者がローカルで情報を漏洩させることが可能になります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Grafana Labs の Grafana におけるクロスサイトスクリプティングの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-011750.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における境界外読み取りに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048637.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2025-08-19T17:46+09:00",
+      "published": "2026-12-17T13:44+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Grafana Labs の Grafana には、クロスサイトスクリプティングの脆弱性、オープンリダイレクトの脆弱性が存在します。",
+      "threat_overview": "Windows Helloの範囲外読み取りの脆弱性により、権限を持つ攻撃者がローカルで特権を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Liferay の Digital Experience Platform におけるクロスサイトスクリプティングの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-022154.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるNULL ポインタデリファレンスに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048636.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2025-12-17T16:55+09:00",
+      "published": "2026-12-17T13:43+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Liferay の Digital Experience Platform には、クロスサイトスクリプティングの脆弱性が存在します。",
+      "threat_overview": "Microsoft Graphics Componentにおけるヌルポインタ参照の脆弱性により、認証済みの攻撃者がローカルで権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

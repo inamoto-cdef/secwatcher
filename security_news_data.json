@@ -1,27 +1,6 @@
 {
-  "last_updated": "2026-12-17 07:56:00",
+  "last_updated": "2026-12-17 12:05:17",
   "items": [
-    {
-      "original_title": "Hinemosにおける認証不備の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000200.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T16:19+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "株式会社NTTデータ先端技術が提供するHinemosには、次の脆弱性が存在します。<ul><li>重要な機能に対する認証の欠如（CWE-306）- CVE-2026-142765</li></ul>この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCER",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
     {
       "original_title": "日立ディスクアレイシステムにおけるSVP 脆弱性対策について　(2026年10月分)",
       "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048453.html",
@@ -44,10 +23,10 @@
       ]
     },
     {
-      "original_title": "マイクロソフトのHEVC ビデオ拡張機能等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048452.html",
+      "original_title": "複数の ZyXEL 製品における認証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2022/JVNDB-2022-007481.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T12:54+09:00",
+      "published": "2023-07-14T17:38+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Microsoft Windows Codecs ライブラリのヒープベースのバッファオーバーフローにより、不正な攻撃者がローカルでコードを実行する可能性があります。",
+      "threat_overview": "USG40 ファームウェア、USG40W ファームウェア、USG60 ファームウェア等複数の ZyXEL 製品には、認証に関する脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのRaw 画像拡張機能におけるバッファオーバーリードの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048451.html",
+      "original_title": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品における入力確認に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-015290.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T12:54+09:00",
+      "published": "2023-12-27T12:15+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Raw Image Extension のバッファオーバーリードにより、不正な攻撃者がローカルで情報を漏洩させる可能性があります。",
+      "threat_overview": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品には、HTTP trailer ヘッダを正しく解析しないため、入力確認に関する脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのRaw 画像拡張機能におけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048450.html",
+      "original_title": "Argo Project Authors の Argo CD における重要な機能に対する認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-008496.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T12:54+09:00",
+      "published": "2024-09-20T09:06+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Raw Image Extension におけるヒープベースのバッファオーバーフローにより、不正な攻撃者がネットワーク経由でコードを実行する可能性があります。",
+      "threat_overview": "Argo Project Authors の Argo CD には、重要な機能に対する認証の欠如に関する脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における無効なポインタや参照の解放に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048449.html",
+      "original_title": "Liferay の Digital Experience Platform におけるオープンリダイレクトの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-014426.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T12:54+09:00",
+      "published": "2024-12-12T10:35+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Hyper-Vにおける無効なポインタまたは参照の解放により、認可された攻撃者がローカルでコードを実行できる可能性があります。",
+      "threat_overview": "Liferay の Digital Experience Platform には、オープンリダイレクトの脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048448.html",
+      "original_title": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品におけるエンコードおよびエスケープに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-006246.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T12:54+09:00",
+      "published": "2024-08-23T11:33+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Hyper-VのUse after freeの脆弱性により、認可された攻撃者がローカルでコードを実行できる可能性があります。",
+      "threat_overview": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品には、エンコードおよびエスケープに関する脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048447.html",
+      "original_title": "エンタープライズサーバEP8000ハードウェア マネジメント コンソール(HWMC)製品における脆弱性(CVE-2025-49796他)について",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-007525.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T12:54+09:00",
+      "published": "2026-03-17T16:30+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Hyper-Vのヒープベースのバッファオーバーフローにより、認証された攻撃者がローカルでコードを実行できる可能性があります。",
+      "threat_overview": "ハードウェア マネジメント コンソール(HWMC)およびHRL3(*1)のHWMCコード(*2)に関するセキュリティ問題を修正しました。\n対象製品、および詳細は、次項に記載の対象製品、およびCVEを参照してください。\n\n*1HRL(HA Reset feature for LPAR)：系切替機構を搭",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における二重解放に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048446.html",
+      "original_title": "Liferay の Digital Experience Platform および Liferay Portal におけるクロスサイトスクリプティングの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-022303.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T12:54+09:00",
+      "published": "2025-12-18T16:32+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows の暗号化サービスにおけるダブルフリーの脆弱性により、権限を持つ攻撃者がローカルでコードを実行する可能性があります。",
+      "threat_overview": "Liferay の Digital Experience Platform および Liferay Portal には、クロスサイトスクリプティングの脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品における競合状態に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048445.html",
+      "original_title": "Grafana Labs の Grafana におけるクロスサイトスクリプティングの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-011750.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-16T12:54+09:00",
+      "published": "2025-08-19T17:46+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +184,28 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "不適切な同期による共有リソースの同時実行（「競合状態」）の脆弱性がWindows Hyper-Vに存在し、認可された攻撃者がローカルで権限を昇格させることが可能です。",
+      "threat_overview": "Grafana Labs の Grafana には、クロスサイトスクリプティングの脆弱性、オープンリダイレクトの脆弱性が存在します。",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Liferay の Digital Experience Platform におけるクロスサイトスクリプティングの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-022154.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2025-12-17T16:55+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "Liferay の Digital Experience Platform には、クロスサイトスクリプティングの脆弱性が存在します。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

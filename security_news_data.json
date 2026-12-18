@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-18 16:50:58",
+  "last_updated": "2026-12-18 23:45:15",
   "items": [
     {
-      "original_title": "Siemens製品に対するアップデート（2026年12月）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045870.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品における複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048904.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T11:46+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "新規：18件<ul><li><a href=\"https://cert-portal.siemens.com/productcert/html/ssa-008010.html\" target=\"_blank\">SSA-008010: Improper Checksum Verification Vu",
+      "threat_overview": "Windows Autopilotにおけるuse after freeの脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048645.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048903.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T16:42+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "<ul><li><a href=\"https://kb.cert.org/vuls/id/690630\" target=\"_blank\">Vulnerability Note VU#690630 Multiple vulnerabilities identified in SmartOS versi",
+      "threat_overview": "Windows の TCP/IP における Use after free により、不正な攻撃者が隣接するネットワークを通じてサービス拒否を引き起こす可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048644.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における境界外書き込みに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048902.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T16:42+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。\n\n新規：19件<ul><li><a href=\"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01\" target",
+      "threat_overview": "Windows Management Instrumentationの境界外書き込みにより、認証済みの攻撃者がローカルで特権を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048643.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品におけるリンク解釈に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048901.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T16:42+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "<ul><li><a href=\"https://kb.cert.org/vuls/id/368168\" target=\"_blank\">Vulnerability Note VU#368168 Multiple versions of SmartOS contain an OS command i",
+      "threat_overview": "サービススタック更新におけるファイルアクセス前の不適切なリンク解決（「リンクフォロー」）により、権限を持つ攻撃者がローカルで権限を昇格させることが可能になります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048642.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048900.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T16:42+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "The Apache Software Foundationから、Apache Tomcatの17件の脆弱性に関するアドバイザリが公開されました。\n<ul><li><a href=\"https://tomcat.apache.org/security-11.html#Fixed_in_Apache_",
+      "threat_overview": "Windows Autopilot の use after free により、権限を持つ攻撃者がローカルで権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048641.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における整数アンダーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048899.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T16:42+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "<ul><li><a href=\"https://kb.cert.org/vuls/id/171529\" target=\"_blank\">Vulnerability Note VU#171529 MediaTek WiFi AP driver heap buffer overflow in 802.",
+      "threat_overview": "Windows NTFSにおける整数のアンダーフロー（ラップまたは巻き戻り）により、認可された攻撃者がローカルで権限を昇格させることが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトの.NET SDK等の複数製品におけるシステム構成または設定の外部制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048640.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品における複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048898.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T13:44+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "不適切なアクセス制御により、.NET VSTest CLIで認証された攻撃者がローカルで権限を昇格する可能性があります。",
+      "threat_overview": "Windows Autopilotの使用後に解放が行われることで、権限を持つ攻撃者がローカルで権限を昇格させることが可能になります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのAzure Storage Blobsにおけるクロスサイトリクエストフォージェリの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048639.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品におけるバッファオーバーリードの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048897.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T13:44+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Azure Storage Libraryに存在するクロスサイトリクエストフォージェリ（CSRF）の脆弱性により、未認証の攻撃者がネットワークを介してセキュリティ機能を回避できる可能性があります。",
+      "threat_overview": "Windows USB ハブドライバーのバッファオーバーリードにより、不正な攻撃者が物理的な攻撃を通じて情報を漏洩させる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における型の取り違えに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048638.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における制限またはスロットリング無しのリソースの割り当てに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048896.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T13:44+09:00",
+      "published": "2026-12-18T14:26+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "クライアントサーバーランタイムサブシステム（CSRSS）において互換性のない型を使用すること（「型の混乱」）によりリソースにアクセスし、認可された攻撃者がローカルで情報を漏洩させることが可能になります。",
+      "threat_overview": "Windows HTTPプロトコルスタックにおける制限や制御がないリソース割り当てにより、不正な攻撃者がネットワーク上でサービス拒否攻撃を引き起こす可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における境界外読み取りに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048637.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品における解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048895.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-17T13:44+09:00",
+      "published": "2026-12-18T14:25+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Helloの範囲外読み取りの脆弱性により、権限を持つ攻撃者がローカルで特権を昇格させることが可能です。",
+      "threat_overview": "Windows Autopilot における Use after free の脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

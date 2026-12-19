@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 13:15:17",
+  "last_updated": "2026-12-19 19:29:54",
   "items": [
     {
       "original_title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品における複数の脆弱性",
@@ -423,6 +423,27 @@
     },
     {
       "original_title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/index.php#2026-12-16-1",
+      "source": "PHP Security Advisories",
+      "published": "2026-12-16",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "PHP Security Advisories",
+        "Medium"
+      ],
+      "threat_overview": "The PHP security team announces upcoming security releases scheduled for Thursday, 17 December 2026, between 14:00 and 14:30 UTC. These releases are p",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Upcoming Critical PHP Security Release",
       "url": "https://www.php.net/index.php#2026-11-18-1",
       "source": "PHP Security Advisories",
       "published": "2026-11-18",
@@ -605,27 +626,6 @@
         "Medium"
       ],
       "threat_overview": "The PHP team is pleased to announce the second release candidate of PHP 8.6.0, RC3. This continues the PHP 8.6 release cycle, whose rough outline is s",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "PHP 8.6.0 RC2 available for testing",
-      "url": "https://www.php.net/index.php#2026-09-24-1",
-      "source": "PHP Security Advisories",
-      "published": "2026-09-24",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "PHP Security Advisories",
-        "Medium"
-      ],
-      "threat_overview": "The PHP team is pleased to announce the first release candidate of PHP 8.6.0, RC2. It is not a typo: a mistake was made while packaging RC1, so RC2 wa",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

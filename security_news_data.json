@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-12-21 13:26:35",
+  "last_updated": "2026-12-21 21:41:49",
   "items": [
+    {
+      "original_title": "Siemens製品に対するアップデート（2026年12月）",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045870.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-03T11:46+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "新規：19件<ul><li><a href=\"https://cert-portal.siemens.com/productcert/html/ssa-008010.html\" target=\"_blank\">SSA-008010: Improper Checksum Verification Vu",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
     {
       "original_title": "Hitachi Virtual Storage Platform One SDS Blockにおける認証アルゴリズムの不適切な実装による脆弱性(CVE-2026-106635)について",
       "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049021.html",
@@ -185,27 +206,6 @@
         "Medium"
       ],
       "threat_overview": "Windows CoreShell のヒープベースのバッファオーバーフローにより、認証された攻撃者がローカルで権限を昇格させることが可能です。",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049013.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "Windows Group PolicyにおけるUse after freeの脆弱性により、認可された攻撃者がローカルで権限を昇格させることが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-22 12:04:46",
+  "last_updated": "2026-12-22 20:04:42",
   "items": [
     {
-      "original_title": "Siemens製品に対するアップデート（2026年12月）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045870.html",
+      "original_title": "DevolutionsのDevolutions Serverにおけるアクセス制御に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049295.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-03T11:46+09:00",
+      "published": "2026-12-22T12:43+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "新規：19件<ul><li><a href=\"https://cert-portal.siemens.com/productcert/html/ssa-008010.html\" target=\"_blank\">SSA-008010: Improper Checksum Verification Vu",
+      "threat_overview": "Devolutions Server 2026.3.15.0およびそれ以前のバージョンにおけるSynchronizerエントリテンプレート機能の不適切なアクセス制御により、閲覧専用アクセス権を持つ認証済み攻撃者が、細工されたSynchronizerテンプレート識別子を介してボールト内のエントリのパス",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Hitachi Virtual Storage Platform One SDS Blockにおける認証アルゴリズムの不適切な実装による脆弱性(CVE-2026-106635)について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049021.html",
+      "original_title": "GoogleのGoogle Chromeにおける境界外書き込みに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049294.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:43+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Hitachi Virtual Storage Platform One SDS Blockにおけるユーザー認証機能に、認証アルゴリズムの不適切な実装による脆弱性が存在します。",
+      "threat_overview": "Android向けGoogle Chromeのバージョン158.0.8127.107以前のDawnにおける境界外書き込みの脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumセキュリティの深刻度は高と評価され",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049020.html",
+      "original_title": "GoogleのGoogle Chromeにおける型の取り違えに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049293.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:43+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "新規：11件<ul><li><a href=\"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01 target=\">ICSA-26-351-01: Crebri Technologies ERP</a></li><li><a ",
+      "threat_overview": "Android版Google Chromeの158.0.8127.107以前のANGLEにおける型の混乱により、リモートの攻撃者が細工されたHTMLページを介してサンドボックスの外で任意のコードを実行できる可能性がありました。（Chromiumのセキュリティ重大度は高です）",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "日立ディスクアレイシステムにおけるSVPの脆弱性(CVE-2025-7386)について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049019.html",
+      "original_title": "GoogleのGoogle Chromeにおける境界外書き込みに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049292.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:43+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "外部認証をしている場合、CVE-2025-7386認証に関わる情報が露出する脆弱性が存在します。 日立ディスクアレイシステムに蓄積されているデータを読み取られることはありません。",
+      "threat_overview": "Windows版Google Chromeのバージョン158.0.8127.107より前のDawnにおいて、境界外書き込みの脆弱性が存在し、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumのセキュリティ重大度は高です）",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "日立ディスクアレイシステムにおける情報漏洩の脆弱性について",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049018.html",
+      "original_title": "GoogleのGoogle Chromeにおける解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049291.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:43+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "SMI-SプロバイダにXXE(XML外部実体参照)攻撃の脆弱性が存在します。\n<a href=\"https://www.cve.org/CVERecord?id=CVE-2023-37364\" target=\"_blank\">CVE - CVE-2023-37364 (mitre.org)</a>",
+      "threat_overview": "Android版Google Chromeのバージョン158.0.8127.107以前のSkiaにおけるUse after freeの脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumのセキュリティ重大度は",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "Ping IdentityのPingAMにおける不完全なブラックリストに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049017.html",
+      "original_title": "GoogleのGoogle Chromeにおける整数オーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049290.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:43+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "PingAMのデフォルト設定で強化されていないセルフホスト型プラットフォーム展開（ユーザー管理にPingIDMが設定されている展開やForgeOps展開を含む）において、セルフサービス登録のプロセスがトップレベルのレルムで公開されている場合、不適切な検証による脆弱性が存在します。この状況下では、攻撃",
+      "threat_overview": "Android版Google Chromeのバージョン158.0.8127.107より前に存在したSkiaの整数オーバーフローにより、レンダラプロセスが侵害される可能性がありました。これにより、リモートの攻撃者が細工されたHTMLページを通じてサンドボックス外で任意のコードを実行できる危険性がありま",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "EncodeのDjango REST Frameworkにおけるクロスサイトスクリプティングの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-030129.html",
+      "original_title": "GoogleのGoogle Chromeにおける解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049289.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "パッケージdjangorestframeworkの3.15.2より前のバージョンには、break_long_headersテンプレートフィルターを介したクロスサイトスクリプティング（XSS）の脆弱性があります。この脆弱性は、＜br＞タグで分割および結合する前の入力が不適切にサニタイズされていることが",
+      "threat_overview": "Android版Google Chromeのバージョン158.0.8127.107未満のANGLEにおけるUse after freeの脆弱性により、リモート攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumのセキュリティ重大度は",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049016.html",
+      "original_title": "GoogleのGoogle Chromeにおける境界外読み取りに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049288.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "WindowsリモートデスクトップにおけるUse After Freeの脆弱性により、不正な攻撃者がネットワーク経由でコードを実行できる可能性があります。",
+      "threat_overview": "158.0.8127.107以前のGoogle ChromeのWebGLにおける境界外読み取りの脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外のメモリを読み取ることが可能でした。（Chromiumセキュリティの重大度は高と評価されています）",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049015.html",
+      "original_title": "GoogleのGoogle Chromeにおける境界外読み取りに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049287.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows NFC クラス拡張のヒープベースのバッファオーバーフローにより、認可された攻撃者が物理的な攻撃を行うことでコードを実行する可能性があります。",
+      "threat_overview": "Google ChromeのMac版158.0.8127.107より前のバージョンにおいて、Storageの範囲外読み取りの脆弱性により、レンダラープロセスが侵害されました。これにより、リモート攻撃者は細工されたネットワークトラフィックを介してサンドボックス外のメモリを読み取ることが可能でした。（C",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049014.html",
+      "original_title": "GoogleのGoogle Chromeにおける解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049286.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-21T11:24+09:00",
+      "published": "2026-12-22T12:42+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows CoreShell のヒープベースのバッファオーバーフローにより、認証された攻撃者がローカルで権限を昇格させることが可能です。",
+      "threat_overview": "Android版Google Chromeのバージョン158.0.8127.107より前のSkiaにおけるUse after freeの脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumセキュリティ重大度は",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

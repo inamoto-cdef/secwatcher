@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-23 14:05:38",
+  "last_updated": "2026-12-23 22:15:21",
   "items": [
     {
-      "original_title": "7-Zipにおける境界外書き込みに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049321.html",
+      "original_title": "GROWIにおける情報漏えいの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000208.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T14:14+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "7-Zipのバージョン26.06以前には、LZXデコーダーにヒープの境界外書き込みの脆弱性が存在します。この脆弱性により、継続CABボリュームがより小さなウィンドウを宣言した場合、攻撃者がメモリを破損させる可能性があります。攻撃者は被害者を誘導して、特殊に作成されたマルチボリュームCABアーカイブを",
+      "threat_overview": "株式会社GROWIが提供するGROWIにおいて、OpenTelemetryのトレースに記録する情報を匿名化する機能に次の脆弱性が存在します。<ul><li>情報漏えい（CWE-200）- CVE-2026-155469</li></ul>\nこの脆弱性情報は、製品利用者への周知を目的に、開発者がJPC",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのAzure NFS mount helperにおける信頼できない検索パスに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049320.html",
+      "original_title": "EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000204.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:28+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Azure NFSマウントヘルパー（aznfs）の信頼されていない検索パスの脆弱性により、認可された攻撃者がローカルで特権を昇格させることが可能となります。",
+      "threat_overview": "株式会社イーシーキューブが提供するEC-CUBE 3系には、次の脆弱性が存在します。\n<ul><li>代替パスまたはチャネルを使用した認証回避（CWE-288）- CVE-2026-154041</li></ul>\nこの脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、J",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのAspireにおける認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049319.html",
+      "original_title": "WordPress用プラグインNinja Formsにおける複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000206.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:24+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Aspireにおける認可の欠如により、未承認の攻撃者がネットワーク経由でセキュリティ機能を回避することが可能となる。",
+      "threat_overview": "Saturday Driveが提供するWordPress用プラグインNinja Formsには、次の複数の脆弱性が存在します。\n<ul><li>テンプレートエンジンによる特殊要素の不適切な無害化処理（CWE-1336）- CVE-2026-154833</li><li>出力に対する不適切なエスケープ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのAspireにおける送信データへの重要な情報の挿入に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049318.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 21h2等の複数製品における型の取り違えに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049521.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "ASP.NET Aspireにおける送信データへの機密情報の挿入により、認証済みの攻撃者がローカル環境で権限を昇格させることが可能です。",
+      "threat_overview": "Windows Frame Server Network Camera Sourceにおける互換性のない型（「型混乱」）を使用したリソースアクセスにより、認可された攻撃者がローカルで特権を昇格させることができます。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのAspireにおけるアクセスパーミションのディレクトリの一時ファイル作成に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049317.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1809等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049520.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "NET Aspireのディレクトリ内で安全でない権限の一時ファイルが作成されるため、認可された攻撃者がローカルで権限を昇格させることが可能です。",
+      "threat_overview": "Windows Connected Devices Platform Serviceにおけるヒープベースのバッファオーバーフローにより、認可された攻撃者がローカルで権限を昇格させることが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのHEIF 画像拡張機能における解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049316.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品における複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049519.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "HEIFイメージ拡張機能における解放後使用の脆弱性により、不正な攻撃者がローカルでコードを実行できる可能性があります。",
+      "threat_overview": "アプリケーション仮想化におけるヒープベースのバッファオーバーフローにより、権限を持つ攻撃者がローカルで権限を昇格させることが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "DevolutionsのDevolutions Serverにおける認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049315.html",
+      "original_title": "マイクロソフトのMicrosoft Windows Server 2016等の複数製品における解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049518.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Devolutions Server 2026.3.5.0 およびそれ以前のバージョンにおける添付ファイル履歴APIの認可不足により、認証された低権限ユーザーが特別に細工されたAPIリクエストを介して、ボールトの添付ファイルを恒久的に削除または復元することが可能です。",
+      "threat_overview": "Windows Deployment Services における解放後使用の脆弱性により、不正な攻撃者がネットワーク経由でコードを実行できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "DevolutionsのDevolutions Serverにおける重要な情報の平文保存に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049314.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品における認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049517.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Devolutions Server 2026.3.5.0およびそれ以前のバージョンにおいて、敏感情報がデータベース内に平文で保存されているため、データベースの読み取り権限を持つ攻撃者は、保存されたレコードを直接検査することで外部アイデンティティプロバイダーのトークンおよびアクティブなセッション識別",
+      "threat_overview": "Windows内部システムユーザープロファイルで認証が欠如しているため、認可された攻撃者がローカルで改ざんを行うことが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "DevolutionsのDevolutions Serverにおける認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049313.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049516.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Devolutions Server 2026.3.5.0およびそれ以前のバージョンにおいて、ゲートウェイのネットワークスキャントークンAPIに認可の欠如が存在しています。これにより、認証された権限の低いユーザーがネットワークスキャントークンを生成し、巧妙に作成されたAPIリクエストを通じてゲートウ",
+      "threat_overview": "Windowsの問題ステップレコーダーにおけるヒープベースのバッファオーバーフローにより、認証された攻撃者が物理的な攻撃を行ってコードを実行できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのAzure CycleCloudにおけるOS コマンドインジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049312.html",
+      "original_title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるアクセス制御の不十分な粒度に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049515.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-23T11:56+09:00",
+      "published": "2026-12-23T12:08+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Azure CycleCloud における OS コマンド（「OS コマンドインジェクション」）で使用される特殊要素の不適切な無効化により、認可された攻撃者がネットワーク経由で権限を昇格させることが可能になる脆弱性です。",
+      "threat_overview": "コンソールウィンドウホストのアクセス制御の粒度が不十分であるため、権限を持つ攻撃者がローカルで情報を開示できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

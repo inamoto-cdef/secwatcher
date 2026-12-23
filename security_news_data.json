@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-23 08:41:47",
+  "last_updated": "2026-12-23 14:05:38",
   "items": [
     {
-      "original_title": "DevolutionsのDevolutions Serverにおけるアクセス制御に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049295.html",
+      "original_title": "7-Zipにおける境界外書き込みに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049321.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:43+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Devolutions Server 2026.3.15.0およびそれ以前のバージョンにおけるSynchronizerエントリテンプレート機能の不適切なアクセス制御により、閲覧専用アクセス権を持つ認証済み攻撃者が、細工されたSynchronizerテンプレート識別子を介してボールト内のエントリのパス",
+      "threat_overview": "7-Zipのバージョン26.06以前には、LZXデコーダーにヒープの境界外書き込みの脆弱性が存在します。この脆弱性により、継続CABボリュームがより小さなウィンドウを宣言した場合、攻撃者がメモリを破損させる可能性があります。攻撃者は被害者を誘導して、特殊に作成されたマルチボリュームCABアーカイブを",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける境界外書き込みに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049294.html",
+      "original_title": "マイクロソフトのAzure NFS mount helperにおける信頼できない検索パスに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049320.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:43+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Android向けGoogle Chromeのバージョン158.0.8127.107以前のDawnにおける境界外書き込みの脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumセキュリティの深刻度は高と評価され",
+      "threat_overview": "Azure NFSマウントヘルパー（aznfs）の信頼されていない検索パスの脆弱性により、認可された攻撃者がローカルで特権を昇格させることが可能となります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける型の取り違えに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049293.html",
+      "original_title": "マイクロソフトのAspireにおける認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049319.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:43+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Android版Google Chromeの158.0.8127.107以前のANGLEにおける型の混乱により、リモートの攻撃者が細工されたHTMLページを介してサンドボックスの外で任意のコードを実行できる可能性がありました。（Chromiumのセキュリティ重大度は高です）",
+      "threat_overview": "Aspireにおける認可の欠如により、未承認の攻撃者がネットワーク経由でセキュリティ機能を回避することが可能となる。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける境界外書き込みに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049292.html",
+      "original_title": "マイクロソフトのAspireにおける送信データへの重要な情報の挿入に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049318.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:43+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows版Google Chromeのバージョン158.0.8127.107より前のDawnにおいて、境界外書き込みの脆弱性が存在し、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumのセキュリティ重大度は高です）",
+      "threat_overview": "ASP.NET Aspireにおける送信データへの機密情報の挿入により、認証済みの攻撃者がローカル環境で権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049291.html",
+      "original_title": "マイクロソフトのAspireにおけるアクセスパーミションのディレクトリの一時ファイル作成に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049317.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:43+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Android版Google Chromeのバージョン158.0.8127.107以前のSkiaにおけるUse after freeの脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumのセキュリティ重大度は",
+      "threat_overview": "NET Aspireのディレクトリ内で安全でない権限の一時ファイルが作成されるため、認可された攻撃者がローカルで権限を昇格させることが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける整数オーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049290.html",
+      "original_title": "マイクロソフトのHEIF 画像拡張機能における解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049316.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:43+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Android版Google Chromeのバージョン158.0.8127.107より前に存在したSkiaの整数オーバーフローにより、レンダラプロセスが侵害される可能性がありました。これにより、リモートの攻撃者が細工されたHTMLページを通じてサンドボックス外で任意のコードを実行できる危険性がありま",
+      "threat_overview": "HEIFイメージ拡張機能における解放後使用の脆弱性により、不正な攻撃者がローカルでコードを実行できる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049289.html",
+      "original_title": "DevolutionsのDevolutions Serverにおける認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049315.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:42+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Android版Google Chromeのバージョン158.0.8127.107未満のANGLEにおけるUse after freeの脆弱性により、リモート攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumのセキュリティ重大度は",
+      "threat_overview": "Devolutions Server 2026.3.5.0 およびそれ以前のバージョンにおける添付ファイル履歴APIの認可不足により、認証された低権限ユーザーが特別に細工されたAPIリクエストを介して、ボールトの添付ファイルを恒久的に削除または復元することが可能です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける境界外読み取りに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049288.html",
+      "original_title": "DevolutionsのDevolutions Serverにおける重要な情報の平文保存に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049314.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:42+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "158.0.8127.107以前のGoogle ChromeのWebGLにおける境界外読み取りの脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外のメモリを読み取ることが可能でした。（Chromiumセキュリティの重大度は高と評価されています）",
+      "threat_overview": "Devolutions Server 2026.3.5.0およびそれ以前のバージョンにおいて、敏感情報がデータベース内に平文で保存されているため、データベースの読み取り権限を持つ攻撃者は、保存されたレコードを直接検査することで外部アイデンティティプロバイダーのトークンおよびアクティブなセッション識別",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける境界外読み取りに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049287.html",
+      "original_title": "DevolutionsのDevolutions Serverにおける認証の欠如に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049313.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:42+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Google ChromeのMac版158.0.8127.107より前のバージョンにおいて、Storageの範囲外読み取りの脆弱性により、レンダラープロセスが侵害されました。これにより、リモート攻撃者は細工されたネットワークトラフィックを介してサンドボックス外のメモリを読み取ることが可能でした。（C",
+      "threat_overview": "Devolutions Server 2026.3.5.0およびそれ以前のバージョンにおいて、ゲートウェイのネットワークスキャントークンAPIに認可の欠如が存在しています。これにより、認証された権限の低いユーザーがネットワークスキャントークンを生成し、巧妙に作成されたAPIリクエストを通じてゲートウ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "GoogleのGoogle Chromeにおける解放済みメモリの使用に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049286.html",
+      "original_title": "マイクロソフトのAzure CycleCloudにおけるOS コマンドインジェクションの脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049312.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:42+09:00",
+      "published": "2026-12-23T11:56+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Android版Google Chromeのバージョン158.0.8127.107より前のSkiaにおけるUse after freeの脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス外で任意のコードを実行できる可能性がありました。（Chromiumセキュリティ重大度は",
+      "threat_overview": "Azure CycleCloud における OS コマンド（「OS コマンドインジェクション」）で使用される特殊要素の不適切な無効化により、認可された攻撃者がネットワーク経由で権限を昇格させることが可能になる脆弱性です。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

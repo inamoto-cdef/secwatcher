@@ -1,6 +1,69 @@
 {
-  "last_updated": "2026-12-24 14:52:09",
+  "last_updated": "2026-12-24 22:25:19",
   "items": [
+    {
+      "original_title": "Movable Typeにおける複数の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000205.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-22T12:28+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "シックス・アパート株式会社が提供するMovable Typeには、次の複数の脆弱性が存在します。<ul><li>コードインジェクション（CWE-94）- CVE-2026-139968</li><li>セキュリティ関連の処理に対するレスポンスの違いに起因する情報漏えい（CWE-203）- CVE-2",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049701.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-24T12:10+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "株式会社キーエンスが提供するSafety Device Configuratorには、次の脆弱性が存在します。<a href=\"http://cwe.mitre.org/data/definitions/611.html\" target=\"_blank\"></a><ul><li>XML外部エンティテ",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000209.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-24T12:09+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "株式会社デジジャパンが提供する「ASTEMPO SMART plus」は、クリーニング店経営を行う顧客向けに提供されているスマートフォンアプリです。「ASTEMPO SMART plus」には、次の脆弱性が存在します。\n<ul><li>認証情報の不十分な保護（CWE-522）- CVE-2026-1",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
     {
       "original_title": "クアンタムのCatDV Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
       "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049700.html",
@@ -143,69 +206,6 @@
         "Medium"
       ],
       "threat_overview": "MongoDBサーバーの集約フレームワークに問題があり、特定の定数値が内部クエリの書き換え時に誤って処理される可能性があります。特定の条件下では、読み取りアクセス権を持つ認証済みユーザーが、意図しないフィールド値を集約結果として受け取ることがあります。",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "マイクロソフトのMicrosoft Authentication Library (MSAL)におけるクロスサイトスクリプティングの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049693.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:54+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "Microsoft Authentication Library for JavaScript におけるウェブページ生成中の入力の不適切な無害化（クロスサイトスクリプティング）は、権限のない攻撃者がネットワーク上でなりすましを行うことを可能にします。",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "アップルのHomeView Software等の複数製品における情報漏えいに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049692.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:54+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "メモリ初期化の問題は、改善されたメモリ処理によって対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、macOS Golden Gate 27.3、tvOS 27.3、visionOS 27.3、watchOS 27.3で修正され",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "アップルのiPadOS等の複数製品における情報漏えいに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049691.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:54+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "境界外読み取りの問題は、改善された境界チェックによって対処されました。この問題は、iOS 27.2、iPadOS 27.2、iPadOS 26.7.4、macOS Golden Gate 27.2、macOS Tahoe 26.7.4、tvOS 27.2、visionOS 27.2、および watc",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

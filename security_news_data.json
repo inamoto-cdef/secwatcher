@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-25 08:57:10",
+  "last_updated": "2026-12-25 14:28:42",
   "items": [
     {
-      "original_title": "Movable Typeにおける複数の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000205.html",
+      "original_title": "アップルのmacOSにおける競合状態に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049919.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-22T12:28+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -16,17 +16,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "シックス・アパート株式会社が提供するMovable Typeには、次の複数の脆弱性が存在します。<ul><li>コードインジェクション（CWE-94）- CVE-2026-139968</li><li>セキュリティ関連の処理に対するレスポンスの違いに起因する情報漏えい（CWE-203）- CVE-2",
+      "threat_overview": "シンボリックリンクの処理を改善することで、競合状態に対処しました。この問題はmacOS Golden Gate 27.3で修正されています。この脆弱性により、アプリがroot権限を取得できる可能性がありました。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049701.html",
+      "original_title": "アップルのmacOSにおける競合状態に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049918.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T12:10+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -37,17 +37,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "株式会社キーエンスが提供するSafety Device Configuratorには、次の脆弱性が存在します。<a href=\"http://cwe.mitre.org/data/definitions/611.html\" target=\"_blank\"></a><ul><li>XML外部エンティテ",
+      "threat_overview": "競合状態はロック機構の改善によって対処されました。この問題は macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4 で修正されています。アプリがサービス拒否（DoS）を引き起こす可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000209.html",
+      "original_title": "アップルのmacOSにおける型の取り違えに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049917.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T12:09+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -58,17 +58,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "株式会社デジジャパンが提供する「ASTEMPO SMART plus」は、クリーニング店経営を行う顧客向けに提供されているスマートフォンアプリです。「ASTEMPO SMART plus」には、次の脆弱性が存在します。\n<ul><li>認証情報の不十分な保護（CWE-522）- CVE-2026-1",
+      "threat_overview": "型の混同の問題は、改善されたチェックにより対処されました。この問題は macOS Golden Gate 27.3、macOS Sequoia 15.8.4、および macOS Tahoe 26.7.4 で修正されています。アプリケーションは予期しないシステムの終了を引き起こす可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "クアンタムのCatDV Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049700.html",
+      "original_title": "アップルのmacOSにおける解放済みメモリの使用に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049916.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:55+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -79,17 +79,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Quantum CatDV Serverのバージョン10.8.1以前では、ユーザーアカウントの作成が適切に制限されていません。リモートの攻撃者はアカウント（例：管理者ユーザーアカウント）を作成し、それを使用してアプリケーションに認証済みでアクセスすることが可能です。この脆弱性は2026年12月に実際",
+      "threat_overview": "メモリ管理の改善により、use-after-free の問題が対処されました。この問題は macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4 で修正されています。アプリケーションが予期しないシステム終了を引き起こしたり、カーネ",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "クアンタムのCatDV ServerにおけるSQL インジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049699.html",
+      "original_title": "アップルのiPadOS等の複数製品における境界外読み取りに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049915.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:55+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -100,17 +100,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Quantum CatDV Server バージョン10.8.1以前には、認証済みユーザーがネットワーク経由で機密性と完全性を低下させることが可能な脆弱性が存在し、2026年12月に実際の攻撃で悪用されました。本製品は以前、Square Box（別名 Squarebox）が開発していたCatDVとし",
+      "threat_overview": "範囲外読み取りの問題は、境界チェックの改善により対処されました。この問題は、iOS 26.7.2およびiPadOS 26.7.2、iOS 27.2およびiPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのSQL Server 2017等の複数製品における認可に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049698.html",
+      "original_title": "アップルのiPadOS等の複数製品における不正な認証に関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049914.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:55+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -121,17 +121,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "SQL Serverの不適切な認可により、権限を持つ攻撃者がネットワーク上で情報を開示できる可能性があります。",
+      "threat_overview": "認証の問題は、状態管理の改善により対処されました。この問題はiOS 27.2およびiPadOS 27.2、さらにiPadOS 26.7.4で修正されています。アプリが機密ユーザーデータにアクセスできる可能性があります。",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのSQL Server 2017等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049697.html",
+      "original_title": "アップルのiPadOS等の複数製品における境界外読み取りに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049913.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:55+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -142,17 +142,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "SQL Serverのヒープベースのバッファオーバーフローにより、認証された攻撃者がネットワーク経由で権限を昇格させることが可能です。",
+      "threat_overview": "境界チェックの改善により、範囲外読み取りの問題が対処されました。この問題は、iOS 16.7.2およびiPadOS 16.7.2、iOS 17.2およびiPadOS 17.2、macOS Golden Gate 13.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Teams SDKにおけるデジタル署名の検証に関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049696.html",
+      "original_title": "アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049912.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:55+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -163,17 +163,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Microsoft Teams SDKにおける暗号署名の検証が不適切であるため、不正な攻撃者がネットワーク上でなりすましを行うことが可能となります。",
+      "threat_overview": "境界外書き込みの問題は、メモリ処理の改善により対処されました。この問題は、iOS 16.7.2およびiPadOS 16.7.2、iOS 17.2およびiPadOS 17.2、macOS Golden Gate 13.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2で",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品におけるスタックベースのバッファオーバーフローの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049695.html",
+      "original_title": "アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049911.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:55+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -184,17 +184,17 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "Windows Hyper-Vにおけるスタックベースのバッファオーバーフローにより、認証された攻撃者がローカルで権限を昇格させることが可能です。",
+      "threat_overview": "境界外書き込みの問題は、入力検証の改善によって対処されました。この問題は、iOS 26.7.2およびiPadOS 26.7.2、iOS 27.2およびiPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2で",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
       ]
     },
     {
-      "original_title": "MongoDB Inc.のMongoDBにおけるコードインジェクションの脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049694.html",
+      "original_title": "アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049910.html",
       "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-24T11:54+09:00",
+      "published": "2026-12-25T11:07+09:00",
       "severity": "Medium",
       "affected_tech": [
         "Web Server",
@@ -205,7 +205,7 @@
         "JVN (Japan Vulnerability Notes)",
         "Medium"
       ],
-      "threat_overview": "MongoDBサーバーの集約フレームワークに問題があり、特定の定数値が内部クエリの書き換え時に誤って処理される可能性があります。特定の条件下では、読み取りアクセス権を持つ認証済みユーザーが、意図しないフィールド値を集約結果として受け取ることがあります。",
+      "threat_overview": "入力検証の改善により、境界外書き込みの問題が対処されました。この問題は、iOS 16.7.2 および iPadOS 16.7.2、iOS 17.2 および iPadOS 17.2、macOS Golden Gate 17.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"

@@ -1,6 +1,48 @@
 {
-  "last_updated": "2026-12-25 14:28:42",
+  "last_updated": "2026-12-25 22:13:27",
   "items": [
+    {
+      "original_title": "アップルのiPadOS等の複数製品におけるヒープインスペクションに関する脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049906.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-25T11:07+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "メモリの処理を改善し、メモリの初期化に関する問題に対処しました。この問題は、iOS 26.7.2およびiPadOS 26.7.2、iOS 27.2およびiPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
+    {
+      "original_title": "Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000210.html",
+      "source": "JVN (Japan Vulnerability Notes)",
+      "published": "2026-12-25T12:07+09:00",
+      "severity": "Medium",
+      "affected_tech": [
+        "Web Server",
+        "PHP",
+        "CMS"
+      ],
+      "tags": [
+        "JVN (Japan Vulnerability Notes)",
+        "Medium"
+      ],
+      "threat_overview": "地方公共団体情報システム機構が提供するAndroidアプリ「JPKI利用者ソフト」には、次の脆弱性が存在します。<ul><li>入力リストによる制限が不十分（CWE-183）- CVE-2026-157056</li></ul>この脆弱性情報は、以下の方が製品開発者に直接報告し、製品開発者との調整を",
+      "user_actions": [
+        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
+        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
+      ]
+    },
     {
       "original_title": "アップルのmacOSにおける競合状態に関する脆弱性",
       "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049919.html",
@@ -164,48 +206,6 @@
         "Medium"
       ],
       "threat_overview": "境界外書き込みの問題は、メモリ処理の改善により対処されました。この問題は、iOS 16.7.2およびiPadOS 16.7.2、iOS 17.2およびiPadOS 17.2、macOS Golden Gate 13.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2で",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049911.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-25T11:07+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "境界外書き込みの問題は、入力検証の改善によって対処されました。この問題は、iOS 26.7.2およびiPadOS 26.7.2、iOS 27.2およびiPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2で",
-      "user_actions": [
-        "サーバー管理画面でWAF設定が有効になっているか確認してください。",
-        "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
-      ]
-    },
-    {
-      "original_title": "アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049910.html",
-      "source": "JVN (Japan Vulnerability Notes)",
-      "published": "2026-12-25T11:07+09:00",
-      "severity": "Medium",
-      "affected_tech": [
-        "Web Server",
-        "PHP",
-        "CMS"
-      ],
-      "tags": [
-        "JVN (Japan Vulnerability Notes)",
-        "Medium"
-      ],
-      "threat_overview": "入力検証の改善により、境界外書き込みの問題が対処されました。この問題は、iOS 16.7.2 および iPadOS 16.7.2、iOS 17.2 および iPadOS 17.2、macOS Golden Gate 17.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7",
       "user_actions": [
         "サーバー管理画面でWAF設定が有効になっているか確認してください。",
         "最新のセキュリティパッチ適用状況を確認し、CMSやプラグインを更新してください。"
